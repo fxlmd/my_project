@@ -1,0 +1,1551 @@
+09-24 10:51:57 model_name: CNN_1d
+09-24 10:51:57 data_name: BearingDataset
+09-24 10:51:57 data_dir: C:/Users/鸡脯乔格/Desktop/分类数据(特征版)
+09-24 10:51:57 transfer_task: [[0], [2]]
+09-24 10:51:57 normlizetype: mean-std
+09-24 10:51:57 adabn: True
+09-24 10:51:57 eval_all: False
+09-24 10:51:57 adabn_epochs: 3
+09-24 10:51:57 cuda_device: 0
+09-24 10:51:57 checkpoint_dir: ./checkpoint_adabn
+09-24 10:51:57 pretrained: False
+09-24 10:51:57 batch_size: 64
+09-24 10:51:57 num_workers: 0
+09-24 10:51:57 opt: adam
+09-24 10:51:57 lr: 0.001
+09-24 10:51:57 momentum: 0.9
+09-24 10:51:57 weight_decay: 1e-05
+09-24 10:51:57 lr_scheduler: step
+09-24 10:51:57 gamma: 0.1
+09-24 10:51:57 steps: 150, 250
+09-24 10:51:57 max_epoch: 300
+09-24 10:51:57 print_step: 600
+09-24 10:51:57 using 1 gpus
+09-24 10:51:57 -----Epoch 0/299-----
+09-24 10:51:57 current lr: [0.001]
+09-24 10:51:58 Epoch: 0 [0/1808], Train Loss: 3.0982 Train Acc: 0.1094,275.9 examples/sec 0.23 sec/batch
+09-24 10:51:58 Epoch: 0 source_train-Loss: 2.5267 source_train-Acc: 0.0979, Cost 0.4 sec
+09-24 10:51:58 Epoch: 0 source_val-Loss: 2.4226 source_val-Acc: 0.1015, Cost 0.0 sec
+09-24 10:51:59 Epoch: 0 target_val-Loss: 2.4043 target_val-Acc: 0.1223, Cost 0.8 sec
+09-24 10:51:59 save best model epoch 0, acc 0.1223
+09-24 10:51:59 -----Epoch 1/299-----
+09-24 10:51:59 current lr: [0.001]
+09-24 10:51:59 Epoch: 1 source_train-Loss: 2.3541 source_train-Acc: 0.1455, Cost 0.2 sec
+09-24 10:51:59 Epoch: 1 source_val-Loss: 2.2394 source_val-Acc: 0.1810, Cost 0.0 sec
+09-24 10:52:00 Epoch: 1 target_val-Loss: 2.1927 target_val-Acc: 0.1867, Cost 0.8 sec
+09-24 10:52:00 save best model epoch 1, acc 0.1867
+09-24 10:52:00 -----Epoch 2/299-----
+09-24 10:52:00 current lr: [0.001]
+09-24 10:52:00 Epoch: 2 source_train-Loss: 2.2191 source_train-Acc: 0.1820, Cost 0.1 sec
+09-24 10:52:00 Epoch: 2 source_val-Loss: 2.0793 source_val-Acc: 0.2296, Cost 0.0 sec
+09-24 10:52:01 Epoch: 2 target_val-Loss: 2.0833 target_val-Acc: 0.1975, Cost 0.9 sec
+09-24 10:52:01 save best model epoch 2, acc 0.1975
+09-24 10:52:01 -----Epoch 3/299-----
+09-24 10:52:01 current lr: [0.001]
+09-24 10:52:01 Epoch: 3 source_train-Loss: 2.1100 source_train-Acc: 0.2223, Cost 0.2 sec
+09-24 10:52:01 Epoch: 3 source_val-Loss: 2.1079 source_val-Acc: 0.1788, Cost 0.0 sec
+09-24 10:52:02 Epoch: 3 target_val-Loss: 2.1105 target_val-Acc: 0.1573, Cost 0.8 sec
+09-24 10:52:02 -----Epoch 4/299-----
+09-24 10:52:02 current lr: [0.001]
+09-24 10:52:02 Epoch: 4 source_train-Loss: 2.0512 source_train-Acc: 0.2157, Cost 0.1 sec
+09-24 10:52:02 Epoch: 4 source_val-Loss: 2.0311 source_val-Acc: 0.2252, Cost 0.0 sec
+09-24 10:52:03 Epoch: 4 target_val-Loss: 2.0423 target_val-Acc: 0.3016, Cost 0.9 sec
+09-24 10:52:03 save best model epoch 4, acc 0.3016
+09-24 10:52:03 -----Epoch 5/299-----
+09-24 10:52:03 current lr: [0.001]
+09-24 10:52:03 Epoch: 5 source_train-Loss: 2.0222 source_train-Acc: 0.2450, Cost 0.2 sec
+09-24 10:52:03 Epoch: 5 source_val-Loss: 1.8485 source_val-Acc: 0.3135, Cost 0.0 sec
+09-24 10:52:04 Epoch: 5 target_val-Loss: 2.1318 target_val-Acc: 0.2250, Cost 0.9 sec
+09-24 10:52:04 -----Epoch 6/299-----
+09-24 10:52:04 current lr: [0.001]
+09-24 10:52:04 Epoch: 6 source_train-Loss: 1.9521 source_train-Acc: 0.2522, Cost 0.1 sec
+09-24 10:52:04 Epoch: 6 source_val-Loss: 1.7915 source_val-Acc: 0.3400, Cost 0.0 sec
+09-24 10:52:05 Epoch: 6 target_val-Loss: 2.0144 target_val-Acc: 0.2680, Cost 0.9 sec
+09-24 10:52:05 -----Epoch 7/299-----
+09-24 10:52:05 current lr: [0.001]
+09-24 10:52:05 Epoch: 7 source_train-Loss: 1.9219 source_train-Acc: 0.2588, Cost 0.1 sec
+09-24 10:52:05 Epoch: 7 source_val-Loss: 1.8626 source_val-Acc: 0.2759, Cost 0.0 sec
+09-24 10:52:06 Epoch: 7 target_val-Loss: 2.1009 target_val-Acc: 0.1751, Cost 0.8 sec
+09-24 10:52:06 -----Epoch 8/299-----
+09-24 10:52:06 current lr: [0.001]
+09-24 10:52:06 Epoch: 8 source_train-Loss: 1.8809 source_train-Acc: 0.2765, Cost 0.1 sec
+09-24 10:52:06 Epoch: 8 source_val-Loss: 1.7002 source_val-Acc: 0.3488, Cost 0.0 sec
+09-24 10:52:07 Epoch: 8 target_val-Loss: 1.9550 target_val-Acc: 0.2768, Cost 0.8 sec
+09-24 10:52:07 -----Epoch 9/299-----
+09-24 10:52:07 current lr: [0.001]
+09-24 10:52:07 Epoch: 9 source_train-Loss: 1.8648 source_train-Acc: 0.2760, Cost 0.1 sec
+09-24 10:52:07 Epoch: 9 source_val-Loss: 1.6853 source_val-Acc: 0.3400, Cost 0.0 sec
+09-24 10:52:08 Epoch: 9 target_val-Loss: 1.9628 target_val-Acc: 0.3109, Cost 0.9 sec
+09-24 10:52:08 save best model epoch 9, acc 0.3109
+09-24 10:52:08 -----Epoch 10/299-----
+09-24 10:52:08 current lr: [0.001]
+09-24 10:52:08 Epoch: 10 source_train-Loss: 1.8333 source_train-Acc: 0.2837, Cost 0.1 sec
+09-24 10:52:08 Epoch: 10 source_val-Loss: 1.6590 source_val-Acc: 0.3466, Cost 0.0 sec
+09-24 10:52:09 Epoch: 10 target_val-Loss: 2.0359 target_val-Acc: 0.2848, Cost 0.9 sec
+09-24 10:52:09 -----Epoch 11/299-----
+09-24 10:52:09 current lr: [0.001]
+09-24 10:52:09 Epoch: 11 source_train-Loss: 1.8139 source_train-Acc: 0.3014, Cost 0.5 sec
+09-24 10:52:09 Epoch: 11 source_val-Loss: 1.7459 source_val-Acc: 0.2980, Cost 0.1 sec
+09-24 10:52:16 Epoch: 11 target_val-Loss: 2.2894 target_val-Acc: 0.1989, Cost 6.2 sec
+09-24 10:52:16 -----Epoch 12/299-----
+09-24 10:52:16 current lr: [0.001]
+09-24 10:52:16 Epoch: 12 source_train-Loss: 1.7900 source_train-Acc: 0.3108, Cost 0.8 sec
+09-24 10:52:17 Epoch: 12 source_val-Loss: 1.6123 source_val-Acc: 0.4172, Cost 0.2 sec
+09-24 10:52:23 Epoch: 12 target_val-Loss: 1.9890 target_val-Acc: 0.3072, Cost 6.1 sec
+09-24 10:52:23 -----Epoch 13/299-----
+09-24 10:52:23 current lr: [0.001]
+09-24 10:52:24 Epoch: 13 source_train-Loss: 1.7860 source_train-Acc: 0.2987, Cost 0.9 sec
+09-24 10:52:24 Epoch: 13 source_val-Loss: 1.5782 source_val-Acc: 0.3709, Cost 0.1 sec
+09-24 10:52:30 Epoch: 13 target_val-Loss: 2.0227 target_val-Acc: 0.3305, Cost 5.9 sec
+09-24 10:52:30 save best model epoch 13, acc 0.3305
+09-24 10:52:30 -----Epoch 14/299-----
+09-24 10:52:30 current lr: [0.001]
+09-24 10:52:30 Epoch: 14 source_train-Loss: 1.7592 source_train-Acc: 0.3092, Cost 0.8 sec
+09-24 10:52:31 Epoch: 14 source_val-Loss: 1.6237 source_val-Acc: 0.3554, Cost 0.1 sec
+09-24 10:52:37 Epoch: 14 target_val-Loss: 2.2718 target_val-Acc: 0.1961, Cost 6.4 sec
+09-24 10:52:37 -----Epoch 15/299-----
+09-24 10:52:37 current lr: [0.001]
+09-24 10:52:38 Epoch: 15 source_train-Loss: 1.7437 source_train-Acc: 0.3186, Cost 0.9 sec
+09-24 10:52:38 Epoch: 15 source_val-Loss: 1.5949 source_val-Acc: 0.3819, Cost 0.1 sec
+09-24 10:52:44 Epoch: 15 target_val-Loss: 2.0310 target_val-Acc: 0.3259, Cost 5.9 sec
+09-24 10:52:44 -----Epoch 16/299-----
+09-24 10:52:44 current lr: [0.001]
+09-24 10:52:45 Epoch: 16 source_train-Loss: 1.7554 source_train-Acc: 0.3131, Cost 0.8 sec
+09-24 10:52:45 Epoch: 16 source_val-Loss: 1.5787 source_val-Acc: 0.4106, Cost 0.1 sec
+09-24 10:52:51 Epoch: 16 target_val-Loss: 1.9904 target_val-Acc: 0.3249, Cost 5.9 sec
+09-24 10:52:51 -----Epoch 17/299-----
+09-24 10:52:51 current lr: [0.001]
+09-24 10:52:52 Epoch: 17 source_train-Loss: 1.7185 source_train-Acc: 0.3418, Cost 0.8 sec
+09-24 10:52:52 Epoch: 17 source_val-Loss: 1.5971 source_val-Acc: 0.3863, Cost 0.1 sec
+09-24 10:52:58 Epoch: 17 target_val-Loss: 2.1301 target_val-Acc: 0.3175, Cost 6.0 sec
+09-24 10:52:58 -----Epoch 18/299-----
+09-24 10:52:58 current lr: [0.001]
+09-24 10:52:59 Epoch: 18 source_train-Loss: 1.7411 source_train-Acc: 0.3313, Cost 0.9 sec
+09-24 10:52:59 Epoch: 18 source_val-Loss: 1.5566 source_val-Acc: 0.3974, Cost 0.1 sec
+09-24 10:53:05 Epoch: 18 target_val-Loss: 2.1622 target_val-Acc: 0.2937, Cost 6.2 sec
+09-24 10:53:05 -----Epoch 19/299-----
+09-24 10:53:05 current lr: [0.001]
+09-24 10:53:06 Epoch: 19 source_train-Loss: 1.7344 source_train-Acc: 0.3230, Cost 0.8 sec
+09-24 10:53:06 Epoch: 19 source_val-Loss: 1.6283 source_val-Acc: 0.3907, Cost 0.1 sec
+09-24 10:53:12 Epoch: 19 target_val-Loss: 2.1526 target_val-Acc: 0.2470, Cost 6.0 sec
+09-24 10:53:12 -----Epoch 20/299-----
+09-24 10:53:12 current lr: [0.001]
+09-24 10:53:12 Epoch: 20 [1280/1808], Train Loss: 1.9197 Train Acc: 0.2677,499.9 examples/sec 0.12 sec/batch
+09-24 10:53:13 Epoch: 20 source_train-Loss: 1.7286 source_train-Acc: 0.3241, Cost 0.9 sec
+09-24 10:53:13 Epoch: 20 source_val-Loss: 1.5903 source_val-Acc: 0.3996, Cost 0.1 sec
+09-24 10:53:19 Epoch: 20 target_val-Loss: 2.3403 target_val-Acc: 0.2554, Cost 5.9 sec
+09-24 10:53:19 -----Epoch 21/299-----
+09-24 10:53:19 current lr: [0.001]
+09-24 10:53:19 Epoch: 21 source_train-Loss: 1.7093 source_train-Acc: 0.3396, Cost 0.8 sec
+09-24 10:53:20 Epoch: 21 source_val-Loss: 1.7599 source_val-Acc: 0.2892, Cost 0.1 sec
+09-24 10:53:25 Epoch: 21 target_val-Loss: 2.4959 target_val-Acc: 0.2302, Cost 5.7 sec
+09-24 10:53:25 -----Epoch 22/299-----
+09-24 10:53:25 current lr: [0.001]
+09-24 10:53:26 Epoch: 22 source_train-Loss: 1.7136 source_train-Acc: 0.3390, Cost 0.8 sec
+09-24 10:53:26 Epoch: 22 source_val-Loss: 1.5426 source_val-Acc: 0.4128, Cost 0.1 sec
+09-24 10:53:32 Epoch: 22 target_val-Loss: 2.3544 target_val-Acc: 0.3025, Cost 5.4 sec
+09-24 10:53:32 -----Epoch 23/299-----
+09-24 10:53:32 current lr: [0.001]
+09-24 10:53:32 Epoch: 23 source_train-Loss: 1.6790 source_train-Acc: 0.3540, Cost 0.7 sec
+09-24 10:53:33 Epoch: 23 source_val-Loss: 1.5090 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:53:38 Epoch: 23 target_val-Loss: 2.2184 target_val-Acc: 0.2880, Cost 5.7 sec
+09-24 10:53:38 -----Epoch 24/299-----
+09-24 10:53:38 current lr: [0.001]
+09-24 10:53:39 Epoch: 24 source_train-Loss: 1.7002 source_train-Acc: 0.3457, Cost 0.8 sec
+09-24 10:53:39 Epoch: 24 source_val-Loss: 1.5084 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:53:45 Epoch: 24 target_val-Loss: 2.2361 target_val-Acc: 0.2652, Cost 5.4 sec
+09-24 10:53:45 -----Epoch 25/299-----
+09-24 10:53:45 current lr: [0.001]
+09-24 10:53:45 Epoch: 25 source_train-Loss: 1.6905 source_train-Acc: 0.3435, Cost 0.8 sec
+09-24 10:53:45 Epoch: 25 source_val-Loss: 1.5632 source_val-Acc: 0.3775, Cost 0.1 sec
+09-24 10:53:51 Epoch: 25 target_val-Loss: 2.3209 target_val-Acc: 0.2703, Cost 5.4 sec
+09-24 10:53:51 -----Epoch 26/299-----
+09-24 10:53:51 current lr: [0.001]
+09-24 10:53:52 Epoch: 26 source_train-Loss: 1.6606 source_train-Acc: 0.3534, Cost 0.7 sec
+09-24 10:53:52 Epoch: 26 source_val-Loss: 1.4923 source_val-Acc: 0.4128, Cost 0.1 sec
+09-24 10:53:57 Epoch: 26 target_val-Loss: 2.3404 target_val-Acc: 0.2152, Cost 5.4 sec
+09-24 10:53:57 -----Epoch 27/299-----
+09-24 10:53:57 current lr: [0.001]
+09-24 10:53:58 Epoch: 27 source_train-Loss: 1.6660 source_train-Acc: 0.3556, Cost 0.7 sec
+09-24 10:53:58 Epoch: 27 source_val-Loss: 1.5216 source_val-Acc: 0.4194, Cost 0.1 sec
+09-24 10:54:04 Epoch: 27 target_val-Loss: 2.2707 target_val-Acc: 0.1928, Cost 5.8 sec
+09-24 10:54:04 -----Epoch 28/299-----
+09-24 10:54:04 current lr: [0.001]
+09-24 10:54:05 Epoch: 28 source_train-Loss: 1.6694 source_train-Acc: 0.3590, Cost 0.9 sec
+09-24 10:54:05 Epoch: 28 source_val-Loss: 1.4893 source_val-Acc: 0.4172, Cost 0.1 sec
+09-24 10:54:11 Epoch: 28 target_val-Loss: 2.1889 target_val-Acc: 0.3151, Cost 6.2 sec
+09-24 10:54:11 -----Epoch 29/299-----
+09-24 10:54:11 current lr: [0.001]
+09-24 10:54:12 Epoch: 29 source_train-Loss: 1.6404 source_train-Acc: 0.3656, Cost 1.0 sec
+09-24 10:54:12 Epoch: 29 source_val-Loss: 1.5419 source_val-Acc: 0.3951, Cost 0.1 sec
+09-24 10:54:18 Epoch: 29 target_val-Loss: 2.2234 target_val-Acc: 0.2208, Cost 6.3 sec
+09-24 10:54:18 -----Epoch 30/299-----
+09-24 10:54:18 current lr: [0.001]
+09-24 10:54:19 Epoch: 30 source_train-Loss: 1.6466 source_train-Acc: 0.3656, Cost 0.9 sec
+09-24 10:54:19 Epoch: 30 source_val-Loss: 1.4941 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:54:25 Epoch: 30 target_val-Loss: 2.3437 target_val-Acc: 0.2316, Cost 6.0 sec
+09-24 10:54:25 -----Epoch 31/299-----
+09-24 10:54:25 current lr: [0.001]
+09-24 10:54:26 Epoch: 31 source_train-Loss: 1.6433 source_train-Acc: 0.3695, Cost 0.8 sec
+09-24 10:54:26 Epoch: 31 source_val-Loss: 1.5233 source_val-Acc: 0.4238, Cost 0.2 sec
+09-24 10:54:32 Epoch: 31 target_val-Loss: 2.3853 target_val-Acc: 0.2708, Cost 6.0 sec
+09-24 10:54:32 -----Epoch 32/299-----
+09-24 10:54:32 current lr: [0.001]
+09-24 10:54:33 Epoch: 32 source_train-Loss: 1.6550 source_train-Acc: 0.3739, Cost 0.9 sec
+09-24 10:54:33 Epoch: 32 source_val-Loss: 1.4972 source_val-Acc: 0.4349, Cost 0.1 sec
+09-24 10:54:39 Epoch: 32 target_val-Loss: 2.3083 target_val-Acc: 0.2726, Cost 5.6 sec
+09-24 10:54:39 -----Epoch 33/299-----
+09-24 10:54:39 current lr: [0.001]
+09-24 10:54:40 Epoch: 33 source_train-Loss: 1.6424 source_train-Acc: 0.3662, Cost 0.7 sec
+09-24 10:54:40 Epoch: 33 source_val-Loss: 1.5318 source_val-Acc: 0.4018, Cost 0.1 sec
+09-24 10:54:45 Epoch: 33 target_val-Loss: 2.5321 target_val-Acc: 0.2381, Cost 5.3 sec
+09-24 10:54:45 -----Epoch 34/299-----
+09-24 10:54:45 current lr: [0.001]
+09-24 10:54:46 Epoch: 34 source_train-Loss: 1.6169 source_train-Acc: 0.3711, Cost 0.7 sec
+09-24 10:54:46 Epoch: 34 source_val-Loss: 1.5268 source_val-Acc: 0.4062, Cost 0.1 sec
+09-24 10:54:51 Epoch: 34 target_val-Loss: 2.5770 target_val-Acc: 0.2376, Cost 5.3 sec
+09-24 10:54:51 -----Epoch 35/299-----
+09-24 10:54:51 current lr: [0.001]
+09-24 10:54:52 Epoch: 35 source_train-Loss: 1.6719 source_train-Acc: 0.3413, Cost 0.8 sec
+09-24 10:54:52 Epoch: 35 source_val-Loss: 1.5292 source_val-Acc: 0.3951, Cost 0.1 sec
+09-24 10:54:58 Epoch: 35 target_val-Loss: 2.5087 target_val-Acc: 0.2320, Cost 5.5 sec
+09-24 10:54:58 -----Epoch 36/299-----
+09-24 10:54:58 current lr: [0.001]
+09-24 10:54:58 Epoch: 36 source_train-Loss: 1.6117 source_train-Acc: 0.3772, Cost 0.8 sec
+09-24 10:54:59 Epoch: 36 source_val-Loss: 1.4405 source_val-Acc: 0.4305, Cost 0.1 sec
+09-24 10:55:04 Epoch: 36 target_val-Loss: 2.4760 target_val-Acc: 0.2021, Cost 5.5 sec
+09-24 10:55:04 -----Epoch 37/299-----
+09-24 10:55:04 current lr: [0.001]
+09-24 10:55:05 Epoch: 37 source_train-Loss: 1.6294 source_train-Acc: 0.3700, Cost 0.7 sec
+09-24 10:55:05 Epoch: 37 source_val-Loss: 1.5068 source_val-Acc: 0.3841, Cost 0.1 sec
+09-24 10:55:11 Epoch: 37 target_val-Loss: 2.5405 target_val-Acc: 0.2292, Cost 6.2 sec
+09-24 10:55:11 -----Epoch 38/299-----
+09-24 10:55:11 current lr: [0.001]
+09-24 10:55:12 Epoch: 38 source_train-Loss: 1.6175 source_train-Acc: 0.3728, Cost 0.9 sec
+09-24 10:55:12 Epoch: 38 source_val-Loss: 1.5048 source_val-Acc: 0.4018, Cost 0.2 sec
+09-24 10:55:18 Epoch: 38 target_val-Loss: 2.4946 target_val-Acc: 0.2134, Cost 6.2 sec
+09-24 10:55:18 -----Epoch 39/299-----
+09-24 10:55:18 current lr: [0.001]
+09-24 10:55:19 Epoch: 39 source_train-Loss: 1.6591 source_train-Acc: 0.3518, Cost 0.8 sec
+09-24 10:55:19 Epoch: 39 source_val-Loss: 1.4847 source_val-Acc: 0.4415, Cost 0.1 sec
+09-24 10:55:25 Epoch: 39 target_val-Loss: 2.6527 target_val-Acc: 0.2563, Cost 6.0 sec
+09-24 10:55:25 -----Epoch 40/299-----
+09-24 10:55:25 current lr: [0.001]
+09-24 10:55:26 Epoch: 40 source_train-Loss: 1.6267 source_train-Acc: 0.3678, Cost 0.8 sec
+09-24 10:55:26 Epoch: 40 source_val-Loss: 1.5574 source_val-Acc: 0.4106, Cost 0.2 sec
+09-24 10:55:33 Epoch: 40 target_val-Loss: 2.6583 target_val-Acc: 0.2213, Cost 6.5 sec
+09-24 10:55:33 -----Epoch 41/299-----
+09-24 10:55:33 current lr: [0.001]
+09-24 10:55:33 Epoch: 41 [704/1808], Train Loss: 1.6588 Train Acc: 0.3582,265.2 examples/sec 0.23 sec/batch
+09-24 10:55:34 Epoch: 41 source_train-Loss: 1.6467 source_train-Acc: 0.3623, Cost 1.0 sec
+09-24 10:55:34 Epoch: 41 source_val-Loss: 1.5374 source_val-Acc: 0.3907, Cost 0.1 sec
+09-24 10:55:40 Epoch: 41 target_val-Loss: 2.8573 target_val-Acc: 0.2236, Cost 6.1 sec
+09-24 10:55:40 -----Epoch 42/299-----
+09-24 10:55:40 current lr: [0.001]
+09-24 10:55:41 Epoch: 42 source_train-Loss: 1.6481 source_train-Acc: 0.3590, Cost 0.8 sec
+09-24 10:55:41 Epoch: 42 source_val-Loss: 1.6332 source_val-Acc: 0.3179, Cost 0.1 sec
+09-24 10:55:47 Epoch: 42 target_val-Loss: 2.5444 target_val-Acc: 0.2246, Cost 5.8 sec
+09-24 10:55:47 -----Epoch 43/299-----
+09-24 10:55:47 current lr: [0.001]
+09-24 10:55:48 Epoch: 43 source_train-Loss: 1.6332 source_train-Acc: 0.3662, Cost 0.8 sec
+09-24 10:55:48 Epoch: 43 source_val-Loss: 1.4562 source_val-Acc: 0.4437, Cost 0.1 sec
+09-24 10:55:54 Epoch: 43 target_val-Loss: 2.5710 target_val-Acc: 0.2582, Cost 6.0 sec
+09-24 10:55:54 -----Epoch 44/299-----
+09-24 10:55:54 current lr: [0.001]
+09-24 10:55:55 Epoch: 44 source_train-Loss: 1.6097 source_train-Acc: 0.3761, Cost 0.8 sec
+09-24 10:55:55 Epoch: 44 source_val-Loss: 1.4889 source_val-Acc: 0.4305, Cost 0.1 sec
+09-24 10:55:59 Epoch: 44 target_val-Loss: 2.4327 target_val-Acc: 0.2218, Cost 4.1 sec
+09-24 10:55:59 -----Epoch 45/299-----
+09-24 10:55:59 current lr: [0.001]
+09-24 10:55:59 Epoch: 45 source_train-Loss: 1.6057 source_train-Acc: 0.3855, Cost 0.2 sec
+09-24 10:55:59 Epoch: 45 source_val-Loss: 1.4749 source_val-Acc: 0.4415, Cost 0.0 sec
+09-24 10:56:00 Epoch: 45 target_val-Loss: 2.3657 target_val-Acc: 0.1914, Cost 0.8 sec
+09-24 10:56:00 -----Epoch 46/299-----
+09-24 10:56:00 current lr: [0.001]
+09-24 10:56:00 Epoch: 46 source_train-Loss: 1.6191 source_train-Acc: 0.3662, Cost 0.1 sec
+09-24 10:56:00 Epoch: 46 source_val-Loss: 1.4972 source_val-Acc: 0.4040, Cost 0.0 sec
+09-24 10:56:01 Epoch: 46 target_val-Loss: 2.2793 target_val-Acc: 0.2684, Cost 0.8 sec
+09-24 10:56:01 -----Epoch 47/299-----
+09-24 10:56:01 current lr: [0.001]
+09-24 10:56:01 Epoch: 47 source_train-Loss: 1.6179 source_train-Acc: 0.3617, Cost 0.1 sec
+09-24 10:56:01 Epoch: 47 source_val-Loss: 1.4636 source_val-Acc: 0.4459, Cost 0.0 sec
+09-24 10:56:02 Epoch: 47 target_val-Loss: 2.6039 target_val-Acc: 0.2437, Cost 0.8 sec
+09-24 10:56:02 -----Epoch 48/299-----
+09-24 10:56:02 current lr: [0.001]
+09-24 10:56:02 Epoch: 48 source_train-Loss: 1.6071 source_train-Acc: 0.3861, Cost 0.1 sec
+09-24 10:56:02 Epoch: 48 source_val-Loss: 1.5125 source_val-Acc: 0.4305, Cost 0.0 sec
+09-24 10:56:03 Epoch: 48 target_val-Loss: 2.9880 target_val-Acc: 0.1849, Cost 0.8 sec
+09-24 10:56:03 -----Epoch 49/299-----
+09-24 10:56:03 current lr: [0.001]
+09-24 10:56:03 Epoch: 49 source_train-Loss: 1.6292 source_train-Acc: 0.3573, Cost 0.1 sec
+09-24 10:56:03 Epoch: 49 source_val-Loss: 1.4534 source_val-Acc: 0.4503, Cost 0.0 sec
+09-24 10:56:04 Epoch: 49 target_val-Loss: 2.3414 target_val-Acc: 0.2624, Cost 0.8 sec
+09-24 10:56:04 -----Epoch 50/299-----
+09-24 10:56:04 current lr: [0.001]
+09-24 10:56:04 Epoch: 50 source_train-Loss: 1.5971 source_train-Acc: 0.3739, Cost 0.1 sec
+09-24 10:56:04 Epoch: 50 source_val-Loss: 1.4831 source_val-Acc: 0.4106, Cost 0.0 sec
+09-24 10:56:05 Epoch: 50 target_val-Loss: 2.7259 target_val-Acc: 0.2358, Cost 0.8 sec
+09-24 10:56:05 -----Epoch 51/299-----
+09-24 10:56:05 current lr: [0.001]
+09-24 10:56:05 Epoch: 51 source_train-Loss: 1.5904 source_train-Acc: 0.3955, Cost 0.1 sec
+09-24 10:56:05 Epoch: 51 source_val-Loss: 1.5140 source_val-Acc: 0.4150, Cost 0.0 sec
+09-24 10:56:06 Epoch: 51 target_val-Loss: 2.3962 target_val-Acc: 0.2400, Cost 0.9 sec
+09-24 10:56:06 -----Epoch 52/299-----
+09-24 10:56:06 current lr: [0.001]
+09-24 10:56:06 Epoch: 52 source_train-Loss: 1.6060 source_train-Acc: 0.3695, Cost 0.1 sec
+09-24 10:56:06 Epoch: 52 source_val-Loss: 1.4691 source_val-Acc: 0.4128, Cost 0.0 sec
+09-24 10:56:07 Epoch: 52 target_val-Loss: 2.7049 target_val-Acc: 0.1732, Cost 0.8 sec
+09-24 10:56:07 -----Epoch 53/299-----
+09-24 10:56:07 current lr: [0.001]
+09-24 10:56:07 Epoch: 53 source_train-Loss: 1.5858 source_train-Acc: 0.3977, Cost 0.1 sec
+09-24 10:56:07 Epoch: 53 source_val-Loss: 1.4414 source_val-Acc: 0.4459, Cost 0.0 sec
+09-24 10:56:08 Epoch: 53 target_val-Loss: 2.5104 target_val-Acc: 0.2470, Cost 0.9 sec
+09-24 10:56:08 -----Epoch 54/299-----
+09-24 10:56:08 current lr: [0.001]
+09-24 10:56:08 Epoch: 54 source_train-Loss: 1.6000 source_train-Acc: 0.3778, Cost 0.1 sec
+09-24 10:56:08 Epoch: 54 source_val-Loss: 1.4905 source_val-Acc: 0.4481, Cost 0.0 sec
+09-24 10:56:09 Epoch: 54 target_val-Loss: 2.7023 target_val-Acc: 0.2563, Cost 0.9 sec
+09-24 10:56:09 -----Epoch 55/299-----
+09-24 10:56:09 current lr: [0.001]
+09-24 10:56:09 Epoch: 55 source_train-Loss: 1.5802 source_train-Acc: 0.3833, Cost 0.2 sec
+09-24 10:56:09 Epoch: 55 source_val-Loss: 1.4427 source_val-Acc: 0.4636, Cost 0.0 sec
+09-24 10:56:10 Epoch: 55 target_val-Loss: 2.6220 target_val-Acc: 0.2227, Cost 0.9 sec
+09-24 10:56:10 -----Epoch 56/299-----
+09-24 10:56:10 current lr: [0.001]
+09-24 10:56:10 Epoch: 56 source_train-Loss: 1.5933 source_train-Acc: 0.3833, Cost 0.2 sec
+09-24 10:56:10 Epoch: 56 source_val-Loss: 1.4816 source_val-Acc: 0.4459, Cost 0.0 sec
+09-24 10:56:11 Epoch: 56 target_val-Loss: 3.0460 target_val-Acc: 0.1629, Cost 0.9 sec
+09-24 10:56:11 -----Epoch 57/299-----
+09-24 10:56:11 current lr: [0.001]
+09-24 10:56:11 Epoch: 57 source_train-Loss: 1.5938 source_train-Acc: 0.3850, Cost 0.1 sec
+09-24 10:56:11 Epoch: 57 source_val-Loss: 1.5392 source_val-Acc: 0.3863, Cost 0.0 sec
+09-24 10:56:12 Epoch: 57 target_val-Loss: 2.2578 target_val-Acc: 0.2927, Cost 0.8 sec
+09-24 10:56:12 -----Epoch 58/299-----
+09-24 10:56:12 current lr: [0.001]
+09-24 10:56:12 Epoch: 58 source_train-Loss: 1.5819 source_train-Acc: 0.3910, Cost 0.1 sec
+09-24 10:56:12 Epoch: 58 source_val-Loss: 1.5213 source_val-Acc: 0.3841, Cost 0.0 sec
+09-24 10:56:13 Epoch: 58 target_val-Loss: 2.4558 target_val-Acc: 0.2339, Cost 0.8 sec
+09-24 10:56:13 -----Epoch 59/299-----
+09-24 10:56:13 current lr: [0.001]
+09-24 10:56:13 Epoch: 59 source_train-Loss: 1.5814 source_train-Acc: 0.4027, Cost 0.1 sec
+09-24 10:56:13 Epoch: 59 source_val-Loss: 1.4819 source_val-Acc: 0.4371, Cost 0.0 sec
+09-24 10:56:14 Epoch: 59 target_val-Loss: 2.7346 target_val-Acc: 0.2437, Cost 0.8 sec
+09-24 10:56:14 -----Epoch 60/299-----
+09-24 10:56:14 current lr: [0.001]
+09-24 10:56:14 Epoch: 60 source_train-Loss: 1.6216 source_train-Acc: 0.3778, Cost 0.1 sec
+09-24 10:56:14 Epoch: 60 source_val-Loss: 1.5285 source_val-Acc: 0.4327, Cost 0.0 sec
+09-24 10:56:15 Epoch: 60 target_val-Loss: 2.4770 target_val-Acc: 0.2666, Cost 1.3 sec
+09-24 10:56:15 -----Epoch 61/299-----
+09-24 10:56:15 current lr: [0.001]
+09-24 10:56:16 Epoch: 61 source_train-Loss: 1.5816 source_train-Acc: 0.3966, Cost 0.7 sec
+09-24 10:56:16 Epoch: 61 source_val-Loss: 1.6032 source_val-Acc: 0.4106, Cost 0.1 sec
+09-24 10:56:22 Epoch: 61 target_val-Loss: 2.8260 target_val-Acc: 0.1751, Cost 6.2 sec
+09-24 10:56:22 -----Epoch 62/299-----
+09-24 10:56:22 current lr: [0.001]
+09-24 10:56:22 Epoch: 62 [128/1808], Train Loss: 1.6046 Train Acc: 0.3796,762.3 examples/sec 0.08 sec/batch
+09-24 10:56:23 Epoch: 62 source_train-Loss: 1.6078 source_train-Acc: 0.3805, Cost 0.9 sec
+09-24 10:56:23 Epoch: 62 source_val-Loss: 1.5016 source_val-Acc: 0.3996, Cost 0.1 sec
+09-24 10:56:29 Epoch: 62 target_val-Loss: 2.3924 target_val-Acc: 0.2698, Cost 6.1 sec
+09-24 10:56:29 -----Epoch 63/299-----
+09-24 10:56:29 current lr: [0.001]
+09-24 10:56:30 Epoch: 63 source_train-Loss: 1.5852 source_train-Acc: 0.3739, Cost 0.8 sec
+09-24 10:56:30 Epoch: 63 source_val-Loss: 1.4775 source_val-Acc: 0.4283, Cost 0.1 sec
+09-24 10:56:36 Epoch: 63 target_val-Loss: 2.7369 target_val-Acc: 0.2628, Cost 6.1 sec
+09-24 10:56:36 -----Epoch 64/299-----
+09-24 10:56:36 current lr: [0.001]
+09-24 10:56:37 Epoch: 64 source_train-Loss: 1.5628 source_train-Acc: 0.3899, Cost 0.9 sec
+09-24 10:56:38 Epoch: 64 source_val-Loss: 1.4749 source_val-Acc: 0.3929, Cost 0.1 sec
+09-24 10:56:44 Epoch: 64 target_val-Loss: 2.9236 target_val-Acc: 0.1816, Cost 6.2 sec
+09-24 10:56:44 -----Epoch 65/299-----
+09-24 10:56:44 current lr: [0.001]
+09-24 10:56:45 Epoch: 65 source_train-Loss: 1.5807 source_train-Acc: 0.3993, Cost 0.9 sec
+09-24 10:56:45 Epoch: 65 source_val-Loss: 1.4618 source_val-Acc: 0.4150, Cost 0.1 sec
+09-24 10:56:50 Epoch: 65 target_val-Loss: 2.9341 target_val-Acc: 0.1923, Cost 5.7 sec
+09-24 10:56:50 -----Epoch 66/299-----
+09-24 10:56:50 current lr: [0.001]
+09-24 10:56:51 Epoch: 66 source_train-Loss: 1.6103 source_train-Acc: 0.3761, Cost 0.8 sec
+09-24 10:56:51 Epoch: 66 source_val-Loss: 1.4471 source_val-Acc: 0.4172, Cost 0.1 sec
+09-24 10:56:57 Epoch: 66 target_val-Loss: 2.4895 target_val-Acc: 0.2320, Cost 5.6 sec
+09-24 10:56:57 -----Epoch 67/299-----
+09-24 10:56:57 current lr: [0.001]
+09-24 10:56:58 Epoch: 67 source_train-Loss: 1.5863 source_train-Acc: 0.3927, Cost 0.9 sec
+09-24 10:56:58 Epoch: 67 source_val-Loss: 1.5035 source_val-Acc: 0.3951, Cost 0.1 sec
+09-24 10:57:04 Epoch: 67 target_val-Loss: 2.2297 target_val-Acc: 0.2773, Cost 5.5 sec
+09-24 10:57:04 -----Epoch 68/299-----
+09-24 10:57:04 current lr: [0.001]
+09-24 10:57:04 Epoch: 68 source_train-Loss: 1.5706 source_train-Acc: 0.3838, Cost 0.8 sec
+09-24 10:57:04 Epoch: 68 source_val-Loss: 1.4430 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:57:11 Epoch: 68 target_val-Loss: 2.5070 target_val-Acc: 0.2017, Cost 6.2 sec
+09-24 10:57:11 -----Epoch 69/299-----
+09-24 10:57:11 current lr: [0.001]
+09-24 10:57:12 Epoch: 69 source_train-Loss: 1.5475 source_train-Acc: 0.3960, Cost 0.9 sec
+09-24 10:57:12 Epoch: 69 source_val-Loss: 1.4781 source_val-Acc: 0.4393, Cost 0.1 sec
+09-24 10:57:18 Epoch: 69 target_val-Loss: 2.7890 target_val-Acc: 0.2082, Cost 6.1 sec
+09-24 10:57:18 -----Epoch 70/299-----
+09-24 10:57:18 current lr: [0.001]
+09-24 10:57:19 Epoch: 70 source_train-Loss: 1.5771 source_train-Acc: 0.3933, Cost 0.9 sec
+09-24 10:57:19 Epoch: 70 source_val-Loss: 1.4784 source_val-Acc: 0.4216, Cost 0.1 sec
+09-24 10:57:25 Epoch: 70 target_val-Loss: 2.8085 target_val-Acc: 0.2199, Cost 6.1 sec
+09-24 10:57:25 -----Epoch 71/299-----
+09-24 10:57:25 current lr: [0.001]
+09-24 10:57:26 Epoch: 71 source_train-Loss: 1.5722 source_train-Acc: 0.3861, Cost 0.9 sec
+09-24 10:57:26 Epoch: 71 source_val-Loss: 1.4602 source_val-Acc: 0.4194, Cost 0.1 sec
+09-24 10:57:32 Epoch: 71 target_val-Loss: 2.6788 target_val-Acc: 0.2423, Cost 6.2 sec
+09-24 10:57:32 -----Epoch 72/299-----
+09-24 10:57:32 current lr: [0.001]
+09-24 10:57:33 Epoch: 72 source_train-Loss: 1.5586 source_train-Acc: 0.3899, Cost 0.9 sec
+09-24 10:57:33 Epoch: 72 source_val-Loss: 1.4679 source_val-Acc: 0.4724, Cost 0.1 sec
+09-24 10:57:40 Epoch: 72 target_val-Loss: 2.9725 target_val-Acc: 0.2208, Cost 6.4 sec
+09-24 10:57:40 -----Epoch 73/299-----
+09-24 10:57:40 current lr: [0.001]
+09-24 10:57:41 Epoch: 73 source_train-Loss: 1.5604 source_train-Acc: 0.3899, Cost 0.9 sec
+09-24 10:57:41 Epoch: 73 source_val-Loss: 1.4252 source_val-Acc: 0.4768, Cost 0.1 sec
+09-24 10:57:47 Epoch: 73 target_val-Loss: 2.6610 target_val-Acc: 0.2185, Cost 5.9 sec
+09-24 10:57:47 -----Epoch 74/299-----
+09-24 10:57:47 current lr: [0.001]
+09-24 10:57:47 Epoch: 74 source_train-Loss: 1.5481 source_train-Acc: 0.4076, Cost 0.9 sec
+09-24 10:57:48 Epoch: 74 source_val-Loss: 1.5044 source_val-Acc: 0.4018, Cost 0.1 sec
+09-24 10:57:54 Epoch: 74 target_val-Loss: 2.4652 target_val-Acc: 0.2722, Cost 6.4 sec
+09-24 10:57:54 -----Epoch 75/299-----
+09-24 10:57:54 current lr: [0.001]
+09-24 10:57:55 Epoch: 75 source_train-Loss: 1.5693 source_train-Acc: 0.3789, Cost 0.9 sec
+09-24 10:57:55 Epoch: 75 source_val-Loss: 1.4794 source_val-Acc: 0.3753, Cost 0.1 sec
+09-24 10:58:01 Epoch: 75 target_val-Loss: 2.8416 target_val-Acc: 0.1961, Cost 6.1 sec
+09-24 10:58:01 -----Epoch 76/299-----
+09-24 10:58:01 current lr: [0.001]
+09-24 10:58:02 Epoch: 76 source_train-Loss: 1.5782 source_train-Acc: 0.3910, Cost 0.9 sec
+09-24 10:58:02 Epoch: 76 source_val-Loss: 1.5005 source_val-Acc: 0.4194, Cost 0.2 sec
+09-24 10:58:08 Epoch: 76 target_val-Loss: 2.9729 target_val-Acc: 0.2003, Cost 6.1 sec
+09-24 10:58:08 -----Epoch 77/299-----
+09-24 10:58:08 current lr: [0.001]
+09-24 10:58:09 Epoch: 77 source_train-Loss: 1.6080 source_train-Acc: 0.3899, Cost 0.8 sec
+09-24 10:58:09 Epoch: 77 source_val-Loss: 1.4773 source_val-Acc: 0.4238, Cost 0.1 sec
+09-24 10:58:15 Epoch: 77 target_val-Loss: 2.4483 target_val-Acc: 0.2404, Cost 6.1 sec
+09-24 10:58:15 -----Epoch 78/299-----
+09-24 10:58:15 current lr: [0.001]
+09-24 10:58:16 Epoch: 78 source_train-Loss: 1.5662 source_train-Acc: 0.3921, Cost 0.9 sec
+09-24 10:58:16 Epoch: 78 source_val-Loss: 1.4948 source_val-Acc: 0.4283, Cost 0.1 sec
+09-24 10:58:22 Epoch: 78 target_val-Loss: 2.8485 target_val-Acc: 0.2054, Cost 5.9 sec
+09-24 10:58:22 -----Epoch 79/299-----
+09-24 10:58:22 current lr: [0.001]
+09-24 10:58:23 Epoch: 79 source_train-Loss: 1.6003 source_train-Acc: 0.3711, Cost 0.9 sec
+09-24 10:58:23 Epoch: 79 source_val-Loss: 1.4648 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:58:29 Epoch: 79 target_val-Loss: 2.9038 target_val-Acc: 0.1751, Cost 6.0 sec
+09-24 10:58:29 -----Epoch 80/299-----
+09-24 10:58:29 current lr: [0.001]
+09-24 10:58:30 Epoch: 80 source_train-Loss: 1.5848 source_train-Acc: 0.3927, Cost 0.8 sec
+09-24 10:58:30 Epoch: 80 source_val-Loss: 1.4426 source_val-Acc: 0.4106, Cost 0.1 sec
+09-24 10:58:36 Epoch: 80 target_val-Loss: 2.5205 target_val-Acc: 0.2176, Cost 5.7 sec
+09-24 10:58:36 -----Epoch 81/299-----
+09-24 10:58:36 current lr: [0.001]
+09-24 10:58:37 Epoch: 81 source_train-Loss: 1.5364 source_train-Acc: 0.4137, Cost 0.8 sec
+09-24 10:58:37 Epoch: 81 source_val-Loss: 1.4143 source_val-Acc: 0.4592, Cost 0.1 sec
+09-24 10:58:42 Epoch: 81 target_val-Loss: 2.7761 target_val-Acc: 0.1937, Cost 5.2 sec
+09-24 10:58:42 -----Epoch 82/299-----
+09-24 10:58:42 current lr: [0.001]
+09-24 10:58:43 Epoch: 82 [1408/1808], Train Loss: 1.5751 Train Acc: 0.3892,266.9 examples/sec 0.23 sec/batch
+09-24 10:58:43 Epoch: 82 source_train-Loss: 1.5495 source_train-Acc: 0.3977, Cost 0.7 sec
+09-24 10:58:43 Epoch: 82 source_val-Loss: 1.4329 source_val-Acc: 0.4194, Cost 0.1 sec
+09-24 10:58:48 Epoch: 82 target_val-Loss: 2.6752 target_val-Acc: 0.2540, Cost 5.1 sec
+09-24 10:58:48 -----Epoch 83/299-----
+09-24 10:58:48 current lr: [0.001]
+09-24 10:58:49 Epoch: 83 source_train-Loss: 1.5501 source_train-Acc: 0.3927, Cost 0.8 sec
+09-24 10:58:49 Epoch: 83 source_val-Loss: 1.5701 source_val-Acc: 0.4084, Cost 0.1 sec
+09-24 10:58:54 Epoch: 83 target_val-Loss: 2.8856 target_val-Acc: 0.1849, Cost 5.4 sec
+09-24 10:58:54 -----Epoch 84/299-----
+09-24 10:58:54 current lr: [0.001]
+09-24 10:58:55 Epoch: 84 source_train-Loss: 1.5747 source_train-Acc: 0.3794, Cost 0.7 sec
+09-24 10:58:55 Epoch: 84 source_val-Loss: 1.5363 source_val-Acc: 0.3974, Cost 0.1 sec
+09-24 10:59:00 Epoch: 84 target_val-Loss: 2.7979 target_val-Acc: 0.2087, Cost 5.3 sec
+09-24 10:59:00 -----Epoch 85/299-----
+09-24 10:59:00 current lr: [0.001]
+09-24 10:59:01 Epoch: 85 source_train-Loss: 1.5601 source_train-Acc: 0.4071, Cost 0.7 sec
+09-24 10:59:01 Epoch: 85 source_val-Loss: 1.4754 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:59:07 Epoch: 85 target_val-Loss: 2.9564 target_val-Acc: 0.1979, Cost 5.2 sec
+09-24 10:59:07 -----Epoch 86/299-----
+09-24 10:59:07 current lr: [0.001]
+09-24 10:59:07 Epoch: 86 source_train-Loss: 1.5435 source_train-Acc: 0.4004, Cost 0.7 sec
+09-24 10:59:07 Epoch: 86 source_val-Loss: 1.4309 source_val-Acc: 0.4525, Cost 0.1 sec
+09-24 10:59:13 Epoch: 86 target_val-Loss: 2.7836 target_val-Acc: 0.2624, Cost 5.5 sec
+09-24 10:59:13 -----Epoch 87/299-----
+09-24 10:59:13 current lr: [0.001]
+09-24 10:59:14 Epoch: 87 source_train-Loss: 1.5558 source_train-Acc: 0.3905, Cost 0.7 sec
+09-24 10:59:14 Epoch: 87 source_val-Loss: 1.4662 source_val-Acc: 0.4437, Cost 0.1 sec
+09-24 10:59:19 Epoch: 87 target_val-Loss: 2.6370 target_val-Acc: 0.2054, Cost 5.6 sec
+09-24 10:59:19 -----Epoch 88/299-----
+09-24 10:59:19 current lr: [0.001]
+09-24 10:59:20 Epoch: 88 source_train-Loss: 1.5515 source_train-Acc: 0.3921, Cost 0.9 sec
+09-24 10:59:20 Epoch: 88 source_val-Loss: 1.4257 source_val-Acc: 0.4349, Cost 0.2 sec
+09-24 10:59:26 Epoch: 88 target_val-Loss: 2.6557 target_val-Acc: 0.2269, Cost 6.0 sec
+09-24 10:59:26 -----Epoch 89/299-----
+09-24 10:59:26 current lr: [0.001]
+09-24 10:59:27 Epoch: 89 source_train-Loss: 1.5389 source_train-Acc: 0.4159, Cost 0.9 sec
+09-24 10:59:27 Epoch: 89 source_val-Loss: 1.4690 source_val-Acc: 0.4172, Cost 0.1 sec
+09-24 10:59:34 Epoch: 89 target_val-Loss: 2.8817 target_val-Acc: 0.2101, Cost 6.1 sec
+09-24 10:59:34 -----Epoch 90/299-----
+09-24 10:59:34 current lr: [0.001]
+09-24 10:59:34 Epoch: 90 source_train-Loss: 1.5471 source_train-Acc: 0.3988, Cost 0.8 sec
+09-24 10:59:35 Epoch: 90 source_val-Loss: 1.4403 source_val-Acc: 0.4260, Cost 0.1 sec
+09-24 10:59:41 Epoch: 90 target_val-Loss: 2.8194 target_val-Acc: 0.2190, Cost 6.3 sec
+09-24 10:59:41 -----Epoch 91/299-----
+09-24 10:59:41 current lr: [0.001]
+09-24 10:59:42 Epoch: 91 source_train-Loss: 1.5512 source_train-Acc: 0.4043, Cost 0.9 sec
+09-24 10:59:42 Epoch: 91 source_val-Loss: 1.4506 source_val-Acc: 0.4349, Cost 0.1 sec
+09-24 10:59:48 Epoch: 91 target_val-Loss: 2.6747 target_val-Acc: 0.2428, Cost 6.0 sec
+09-24 10:59:48 -----Epoch 92/299-----
+09-24 10:59:48 current lr: [0.001]
+09-24 10:59:49 Epoch: 92 source_train-Loss: 1.5487 source_train-Acc: 0.4087, Cost 0.9 sec
+09-24 10:59:49 Epoch: 92 source_val-Loss: 1.4261 source_val-Acc: 0.4592, Cost 0.1 sec
+09-24 10:59:55 Epoch: 92 target_val-Loss: 2.8984 target_val-Acc: 0.1923, Cost 6.1 sec
+09-24 10:59:55 -----Epoch 93/299-----
+09-24 10:59:55 current lr: [0.001]
+09-24 10:59:56 Epoch: 93 source_train-Loss: 1.5275 source_train-Acc: 0.3877, Cost 0.8 sec
+09-24 10:59:56 Epoch: 93 source_val-Loss: 1.4886 source_val-Acc: 0.3929, Cost 0.1 sec
+09-24 11:00:02 Epoch: 93 target_val-Loss: 2.8731 target_val-Acc: 0.1699, Cost 5.6 sec
+09-24 11:00:02 -----Epoch 94/299-----
+09-24 11:00:02 current lr: [0.001]
+09-24 11:00:02 Epoch: 94 source_train-Loss: 1.5788 source_train-Acc: 0.3916, Cost 0.8 sec
+09-24 11:00:03 Epoch: 94 source_val-Loss: 1.4281 source_val-Acc: 0.4371, Cost 0.1 sec
+09-24 11:00:09 Epoch: 94 target_val-Loss: 2.8197 target_val-Acc: 0.2236, Cost 6.0 sec
+09-24 11:00:09 -----Epoch 95/299-----
+09-24 11:00:09 current lr: [0.001]
+09-24 11:00:09 Epoch: 95 source_train-Loss: 1.5615 source_train-Acc: 0.3977, Cost 0.8 sec
+09-24 11:00:10 Epoch: 95 source_val-Loss: 1.4833 source_val-Acc: 0.4194, Cost 0.1 sec
+09-24 11:00:15 Epoch: 95 target_val-Loss: 2.6768 target_val-Acc: 0.2810, Cost 5.5 sec
+09-24 11:00:15 -----Epoch 96/299-----
+09-24 11:00:15 current lr: [0.001]
+09-24 11:00:16 Epoch: 96 source_train-Loss: 1.5651 source_train-Acc: 0.3827, Cost 0.6 sec
+09-24 11:00:16 Epoch: 96 source_val-Loss: 1.4332 source_val-Acc: 0.4503, Cost 0.1 sec
+09-24 11:00:21 Epoch: 96 target_val-Loss: 2.5900 target_val-Acc: 0.2554, Cost 4.9 sec
+09-24 11:00:21 -----Epoch 97/299-----
+09-24 11:00:21 current lr: [0.001]
+09-24 11:00:22 Epoch: 97 source_train-Loss: 1.5254 source_train-Acc: 0.4132, Cost 0.8 sec
+09-24 11:00:22 Epoch: 97 source_val-Loss: 1.4083 source_val-Acc: 0.4658, Cost 0.1 sec
+09-24 11:00:28 Epoch: 97 target_val-Loss: 2.9034 target_val-Acc: 0.2591, Cost 6.0 sec
+09-24 11:00:28 -----Epoch 98/299-----
+09-24 11:00:28 current lr: [0.001]
+09-24 11:00:28 Epoch: 98 source_train-Loss: 1.5543 source_train-Acc: 0.3905, Cost 0.9 sec
+09-24 11:00:29 Epoch: 98 source_val-Loss: 1.4415 source_val-Acc: 0.4238, Cost 0.1 sec
+09-24 11:00:34 Epoch: 98 target_val-Loss: 2.7452 target_val-Acc: 0.2017, Cost 5.2 sec
+09-24 11:00:34 -----Epoch 99/299-----
+09-24 11:00:34 current lr: [0.001]
+09-24 11:00:35 Epoch: 99 source_train-Loss: 1.5622 source_train-Acc: 0.4004, Cost 0.7 sec
+09-24 11:00:35 Epoch: 99 source_val-Loss: 1.5172 source_val-Acc: 0.3885, Cost 0.1 sec
+09-24 11:00:40 Epoch: 99 target_val-Loss: 2.6047 target_val-Acc: 0.1965, Cost 4.9 sec
+09-24 11:00:40 -----Epoch 100/299-----
+09-24 11:00:40 current lr: [0.001]
+09-24 11:00:40 Epoch: 100 source_train-Loss: 1.5372 source_train-Acc: 0.4065, Cost 0.7 sec
+09-24 11:00:40 Epoch: 100 source_val-Loss: 1.4440 source_val-Acc: 0.4503, Cost 0.1 sec
+09-24 11:00:45 Epoch: 100 target_val-Loss: 3.0172 target_val-Acc: 0.2199, Cost 5.0 sec
+09-24 11:00:45 -----Epoch 101/299-----
+09-24 11:00:45 current lr: [0.001]
+09-24 11:00:46 Epoch: 101 source_train-Loss: 1.5218 source_train-Acc: 0.4004, Cost 0.7 sec
+09-24 11:00:46 Epoch: 101 source_val-Loss: 1.4717 source_val-Acc: 0.4106, Cost 0.1 sec
+09-24 11:00:52 Epoch: 101 target_val-Loss: 2.5432 target_val-Acc: 0.2563, Cost 5.3 sec
+09-24 11:00:52 -----Epoch 102/299-----
+09-24 11:00:52 current lr: [0.001]
+09-24 11:00:52 Epoch: 102 source_train-Loss: 1.4995 source_train-Acc: 0.4198, Cost 0.7 sec
+09-24 11:00:52 Epoch: 102 source_val-Loss: 1.8897 source_val-Acc: 0.3488, Cost 0.1 sec
+09-24 11:00:58 Epoch: 102 target_val-Loss: 2.7046 target_val-Acc: 0.2642, Cost 5.4 sec
+09-24 11:00:58 -----Epoch 103/299-----
+09-24 11:00:58 current lr: [0.001]
+09-24 11:00:58 Epoch: 103 [832/1808], Train Loss: 1.5467 Train Acc: 0.4000,276.0 examples/sec 0.23 sec/batch
+09-24 11:00:59 Epoch: 103 source_train-Loss: 1.4910 source_train-Acc: 0.4275, Cost 0.8 sec
+09-24 11:00:59 Epoch: 103 source_val-Loss: 2.5842 source_val-Acc: 0.2185, Cost 0.1 sec
+09-24 11:01:02 Epoch: 103 target_val-Loss: 2.6568 target_val-Acc: 0.2857, Cost 3.4 sec
+09-24 11:01:02 -----Epoch 104/299-----
+09-24 11:01:02 current lr: [0.001]
+09-24 11:01:02 Epoch: 104 source_train-Loss: 1.4332 source_train-Acc: 0.4640, Cost 0.1 sec
+09-24 11:01:02 Epoch: 104 source_val-Loss: 4.1576 source_val-Acc: 0.1987, Cost 0.0 sec
+09-24 11:01:03 Epoch: 104 target_val-Loss: 3.1583 target_val-Acc: 0.2521, Cost 0.9 sec
+09-24 11:01:03 -----Epoch 105/299-----
+09-24 11:01:03 current lr: [0.001]
+09-24 11:01:03 Epoch: 105 source_train-Loss: 1.3834 source_train-Acc: 0.4829, Cost 0.1 sec
+09-24 11:01:03 Epoch: 105 source_val-Loss: 5.0499 source_val-Acc: 0.2340, Cost 0.0 sec
+09-24 11:01:04 Epoch: 105 target_val-Loss: 2.5321 target_val-Acc: 0.2937, Cost 0.9 sec
+09-24 11:01:04 -----Epoch 106/299-----
+09-24 11:01:04 current lr: [0.001]
+09-24 11:01:04 Epoch: 106 source_train-Loss: 1.4155 source_train-Acc: 0.4475, Cost 0.1 sec
+09-24 11:01:04 Epoch: 106 source_val-Loss: 1.3509 source_val-Acc: 0.4614, Cost 0.0 sec
+09-24 11:01:05 Epoch: 106 target_val-Loss: 2.3440 target_val-Acc: 0.3021, Cost 0.9 sec
+09-24 11:01:05 -----Epoch 107/299-----
+09-24 11:01:05 current lr: [0.001]
+09-24 11:01:05 Epoch: 107 source_train-Loss: 1.3896 source_train-Acc: 0.4640, Cost 0.1 sec
+09-24 11:01:06 Epoch: 107 source_val-Loss: 11.6509 source_val-Acc: 0.1678, Cost 0.0 sec
+09-24 11:01:06 Epoch: 107 target_val-Loss: 2.6533 target_val-Acc: 0.3123, Cost 0.8 sec
+09-24 11:01:06 -----Epoch 108/299-----
+09-24 11:01:06 current lr: [0.001]
+09-24 11:01:06 Epoch: 108 source_train-Loss: 1.3839 source_train-Acc: 0.4690, Cost 0.1 sec
+09-24 11:01:06 Epoch: 108 source_val-Loss: 17.3407 source_val-Acc: 0.1413, Cost 0.0 sec
+09-24 11:01:07 Epoch: 108 target_val-Loss: 2.1196 target_val-Acc: 0.3539, Cost 0.8 sec
+09-24 11:01:07 save best model epoch 108, acc 0.3539
+09-24 11:01:07 -----Epoch 109/299-----
+09-24 11:01:07 current lr: [0.001]
+09-24 11:01:07 Epoch: 109 source_train-Loss: 1.2905 source_train-Acc: 0.5133, Cost 0.1 sec
+09-24 11:01:07 Epoch: 109 source_val-Loss: 22.7671 source_val-Acc: 0.1170, Cost 0.0 sec
+09-24 11:01:08 Epoch: 109 target_val-Loss: 2.5056 target_val-Acc: 0.3021, Cost 0.9 sec
+09-24 11:01:08 -----Epoch 110/299-----
+09-24 11:01:08 current lr: [0.001]
+09-24 11:01:08 Epoch: 110 source_train-Loss: 1.2859 source_train-Acc: 0.5122, Cost 0.1 sec
+09-24 11:01:09 Epoch: 110 source_val-Loss: 11.4114 source_val-Acc: 0.2163, Cost 0.0 sec
+09-24 11:01:09 Epoch: 110 target_val-Loss: 2.5317 target_val-Acc: 0.3366, Cost 0.8 sec
+09-24 11:01:09 -----Epoch 111/299-----
+09-24 11:01:09 current lr: [0.001]
+09-24 11:01:09 Epoch: 111 source_train-Loss: 1.2714 source_train-Acc: 0.5088, Cost 0.1 sec
+09-24 11:01:09 Epoch: 111 source_val-Loss: 10.3881 source_val-Acc: 0.2494, Cost 0.0 sec
+09-24 11:01:10 Epoch: 111 target_val-Loss: 2.2726 target_val-Acc: 0.3520, Cost 0.9 sec
+09-24 11:01:10 -----Epoch 112/299-----
+09-24 11:01:10 current lr: [0.001]
+09-24 11:01:11 Epoch: 112 source_train-Loss: 1.2632 source_train-Acc: 0.5166, Cost 0.1 sec
+09-24 11:01:11 Epoch: 112 source_val-Loss: 18.2355 source_val-Acc: 0.1545, Cost 0.0 sec
+09-24 11:01:11 Epoch: 112 target_val-Loss: 2.4782 target_val-Acc: 0.3525, Cost 0.8 sec
+09-24 11:01:11 -----Epoch 113/299-----
+09-24 11:01:11 current lr: [0.001]
+09-24 11:01:12 Epoch: 113 source_train-Loss: 1.1857 source_train-Acc: 0.5404, Cost 0.2 sec
+09-24 11:01:12 Epoch: 113 source_val-Loss: 18.3535 source_val-Acc: 0.1523, Cost 0.0 sec
+09-24 11:01:12 Epoch: 113 target_val-Loss: 2.1780 target_val-Acc: 0.3441, Cost 0.8 sec
+09-24 11:01:12 -----Epoch 114/299-----
+09-24 11:01:12 current lr: [0.001]
+09-24 11:01:13 Epoch: 114 source_train-Loss: 1.1543 source_train-Acc: 0.5548, Cost 0.1 sec
+09-24 11:01:13 Epoch: 114 source_val-Loss: 1.9711 source_val-Acc: 0.2870, Cost 0.0 sec
+09-24 11:01:13 Epoch: 114 target_val-Loss: 2.5767 target_val-Acc: 0.3875, Cost 0.9 sec
+09-24 11:01:13 save best model epoch 114, acc 0.3875
+09-24 11:01:13 -----Epoch 115/299-----
+09-24 11:01:13 current lr: [0.001]
+09-24 11:01:14 Epoch: 115 source_train-Loss: 1.1834 source_train-Acc: 0.5520, Cost 0.1 sec
+09-24 11:01:14 Epoch: 115 source_val-Loss: 2.3098 source_val-Acc: 0.2494, Cost 0.0 sec
+09-24 11:01:14 Epoch: 115 target_val-Loss: 2.1756 target_val-Acc: 0.3973, Cost 0.9 sec
+09-24 11:01:14 save best model epoch 115, acc 0.3973
+09-24 11:01:14 -----Epoch 116/299-----
+09-24 11:01:14 current lr: [0.001]
+09-24 11:01:15 Epoch: 116 source_train-Loss: 1.1542 source_train-Acc: 0.5564, Cost 0.1 sec
+09-24 11:01:15 Epoch: 116 source_val-Loss: 2.1886 source_val-Acc: 0.3135, Cost 0.0 sec
+09-24 11:01:15 Epoch: 116 target_val-Loss: 2.8355 target_val-Acc: 0.3950, Cost 0.8 sec
+09-24 11:01:15 -----Epoch 117/299-----
+09-24 11:01:15 current lr: [0.001]
+09-24 11:01:16 Epoch: 117 source_train-Loss: 1.1362 source_train-Acc: 0.5653, Cost 0.1 sec
+09-24 11:01:16 Epoch: 117 source_val-Loss: 12.6222 source_val-Acc: 0.2163, Cost 0.0 sec
+09-24 11:01:16 Epoch: 117 target_val-Loss: 1.7822 target_val-Acc: 0.4384, Cost 0.8 sec
+09-24 11:01:16 save best model epoch 117, acc 0.4384
+09-24 11:01:16 -----Epoch 118/299-----
+09-24 11:01:16 current lr: [0.001]
+09-24 11:01:17 Epoch: 118 source_train-Loss: 1.1470 source_train-Acc: 0.5426, Cost 0.1 sec
+09-24 11:01:17 Epoch: 118 source_val-Loss: 2.3860 source_val-Acc: 0.2671, Cost 0.0 sec
+09-24 11:01:17 Epoch: 118 target_val-Loss: 2.4639 target_val-Acc: 0.4043, Cost 0.8 sec
+09-24 11:01:17 -----Epoch 119/299-----
+09-24 11:01:17 current lr: [0.001]
+09-24 11:01:18 Epoch: 119 source_train-Loss: 1.0882 source_train-Acc: 0.5592, Cost 0.1 sec
+09-24 11:01:18 Epoch: 119 source_val-Loss: 5.4778 source_val-Acc: 0.3046, Cost 0.0 sec
+09-24 11:01:18 Epoch: 119 target_val-Loss: 2.0532 target_val-Acc: 0.3917, Cost 0.8 sec
+09-24 11:01:18 -----Epoch 120/299-----
+09-24 11:01:18 current lr: [0.001]
+09-24 11:01:19 Epoch: 120 source_train-Loss: 1.1184 source_train-Acc: 0.5691, Cost 0.1 sec
+09-24 11:01:19 Epoch: 120 source_val-Loss: 16.1293 source_val-Acc: 0.2185, Cost 0.0 sec
+09-24 11:01:19 Epoch: 120 target_val-Loss: 2.8607 target_val-Acc: 0.3529, Cost 0.9 sec
+09-24 11:01:19 -----Epoch 121/299-----
+09-24 11:01:19 current lr: [0.001]
+09-24 11:01:20 Epoch: 121 source_train-Loss: 1.1054 source_train-Acc: 0.5586, Cost 0.1 sec
+09-24 11:01:20 Epoch: 121 source_val-Loss: 2.7917 source_val-Acc: 0.2804, Cost 0.0 sec
+09-24 11:01:20 Epoch: 121 target_val-Loss: 2.1221 target_val-Acc: 0.4211, Cost 0.8 sec
+09-24 11:01:20 -----Epoch 122/299-----
+09-24 11:01:20 current lr: [0.001]
+09-24 11:01:21 Epoch: 122 source_train-Loss: 1.0495 source_train-Acc: 0.5791, Cost 0.1 sec
+09-24 11:01:21 Epoch: 122 source_val-Loss: 2.0485 source_val-Acc: 0.3819, Cost 0.0 sec
+09-24 11:01:22 Epoch: 122 target_val-Loss: 2.0873 target_val-Acc: 0.4318, Cost 0.9 sec
+09-24 11:01:22 -----Epoch 123/299-----
+09-24 11:01:22 current lr: [0.001]
+09-24 11:01:22 Epoch: 123 source_train-Loss: 1.0396 source_train-Acc: 0.5879, Cost 0.1 sec
+09-24 11:01:22 Epoch: 123 source_val-Loss: 2.9470 source_val-Acc: 0.2804, Cost 0.0 sec
+09-24 11:01:23 Epoch: 123 target_val-Loss: 2.1675 target_val-Acc: 0.3861, Cost 1.0 sec
+09-24 11:01:23 -----Epoch 124/299-----
+09-24 11:01:23 current lr: [0.001]
+09-24 11:01:23 Epoch: 124 [256/1808], Train Loss: 1.2279 Train Acc: 0.5257,1528.5 examples/sec 0.04 sec/batch
+09-24 11:01:23 Epoch: 124 source_train-Loss: 1.0749 source_train-Acc: 0.5769, Cost 0.1 sec
+09-24 11:01:23 Epoch: 124 source_val-Loss: 1.8124 source_val-Acc: 0.4724, Cost 0.0 sec
+09-24 11:01:24 Epoch: 124 target_val-Loss: 2.3263 target_val-Acc: 0.3866, Cost 0.8 sec
+09-24 11:01:24 -----Epoch 125/299-----
+09-24 11:01:24 current lr: [0.001]
+09-24 11:01:24 Epoch: 125 source_train-Loss: 1.0159 source_train-Acc: 0.6018, Cost 0.1 sec
+09-24 11:01:24 Epoch: 125 source_val-Loss: 13.9848 source_val-Acc: 0.1921, Cost 0.0 sec
+09-24 11:01:25 Epoch: 125 target_val-Loss: 2.0966 target_val-Acc: 0.4052, Cost 0.8 sec
+09-24 11:01:25 -----Epoch 126/299-----
+09-24 11:01:25 current lr: [0.001]
+09-24 11:01:25 Epoch: 126 source_train-Loss: 1.0353 source_train-Acc: 0.6012, Cost 0.1 sec
+09-24 11:01:25 Epoch: 126 source_val-Loss: 2.2004 source_val-Acc: 0.3400, Cost 0.0 sec
+09-24 11:01:26 Epoch: 126 target_val-Loss: 2.2165 target_val-Acc: 0.4169, Cost 0.8 sec
+09-24 11:01:26 -----Epoch 127/299-----
+09-24 11:01:26 current lr: [0.001]
+09-24 11:01:26 Epoch: 127 source_train-Loss: 1.0307 source_train-Acc: 0.6023, Cost 0.1 sec
+09-24 11:01:26 Epoch: 127 source_val-Loss: 2.9481 source_val-Acc: 0.2848, Cost 0.0 sec
+09-24 11:01:27 Epoch: 127 target_val-Loss: 2.1374 target_val-Acc: 0.4370, Cost 0.9 sec
+09-24 11:01:27 -----Epoch 128/299-----
+09-24 11:01:27 current lr: [0.001]
+09-24 11:01:27 Epoch: 128 source_train-Loss: 0.9946 source_train-Acc: 0.5962, Cost 0.1 sec
+09-24 11:01:27 Epoch: 128 source_val-Loss: 16.5892 source_val-Acc: 0.1876, Cost 0.0 sec
+09-24 11:01:28 Epoch: 128 target_val-Loss: 2.5610 target_val-Acc: 0.4034, Cost 1.0 sec
+09-24 11:01:28 -----Epoch 129/299-----
+09-24 11:01:28 current lr: [0.001]
+09-24 11:01:28 Epoch: 129 source_train-Loss: 1.0118 source_train-Acc: 0.6034, Cost 0.1 sec
+09-24 11:01:28 Epoch: 129 source_val-Loss: 16.3762 source_val-Acc: 0.1876, Cost 0.0 sec
+09-24 11:01:29 Epoch: 129 target_val-Loss: 2.0430 target_val-Acc: 0.4034, Cost 0.8 sec
+09-24 11:01:29 -----Epoch 130/299-----
+09-24 11:01:29 current lr: [0.001]
+09-24 11:01:29 Epoch: 130 source_train-Loss: 0.9554 source_train-Acc: 0.6150, Cost 0.1 sec
+09-24 11:01:29 Epoch: 130 source_val-Loss: 3.1784 source_val-Acc: 0.2715, Cost 0.0 sec
+09-24 11:01:30 Epoch: 130 target_val-Loss: 2.3929 target_val-Acc: 0.3819, Cost 1.0 sec
+09-24 11:01:30 -----Epoch 131/299-----
+09-24 11:01:30 current lr: [0.001]
+09-24 11:01:30 Epoch: 131 source_train-Loss: 1.0156 source_train-Acc: 0.5929, Cost 0.1 sec
+09-24 11:01:30 Epoch: 131 source_val-Loss: 3.3513 source_val-Acc: 0.2804, Cost 0.0 sec
+09-24 11:01:31 Epoch: 131 target_val-Loss: 2.3792 target_val-Acc: 0.4015, Cost 0.9 sec
+09-24 11:01:31 -----Epoch 132/299-----
+09-24 11:01:31 current lr: [0.001]
+09-24 11:01:31 Epoch: 132 source_train-Loss: 0.9945 source_train-Acc: 0.6139, Cost 0.1 sec
+09-24 11:01:31 Epoch: 132 source_val-Loss: 14.7344 source_val-Acc: 0.1678, Cost 0.0 sec
+09-24 11:01:32 Epoch: 132 target_val-Loss: 2.3804 target_val-Acc: 0.3880, Cost 0.8 sec
+09-24 11:01:32 -----Epoch 133/299-----
+09-24 11:01:32 current lr: [0.001]
+09-24 11:01:32 Epoch: 133 source_train-Loss: 0.9630 source_train-Acc: 0.6195, Cost 0.1 sec
+09-24 11:01:32 Epoch: 133 source_val-Loss: 1.0079 source_val-Acc: 0.5629, Cost 0.0 sec
+09-24 11:01:33 Epoch: 133 target_val-Loss: 2.3896 target_val-Acc: 0.4281, Cost 0.9 sec
+09-24 11:01:33 -----Epoch 134/299-----
+09-24 11:01:33 current lr: [0.001]
+09-24 11:01:33 Epoch: 134 source_train-Loss: 1.0439 source_train-Acc: 0.5924, Cost 0.1 sec
+09-24 11:01:33 Epoch: 134 source_val-Loss: 3.1694 source_val-Acc: 0.2759, Cost 0.0 sec
+09-24 11:01:34 Epoch: 134 target_val-Loss: 2.2250 target_val-Acc: 0.4001, Cost 0.8 sec
+09-24 11:01:34 -----Epoch 135/299-----
+09-24 11:01:34 current lr: [0.001]
+09-24 11:01:34 Epoch: 135 source_train-Loss: 1.0182 source_train-Acc: 0.5874, Cost 0.1 sec
+09-24 11:01:34 Epoch: 135 source_val-Loss: 14.2590 source_val-Acc: 0.1656, Cost 0.0 sec
+09-24 11:01:35 Epoch: 135 target_val-Loss: 1.9275 target_val-Acc: 0.4454, Cost 0.8 sec
+09-24 11:01:35 save best model epoch 135, acc 0.4454
+09-24 11:01:35 -----Epoch 136/299-----
+09-24 11:01:35 current lr: [0.001]
+09-24 11:01:35 Epoch: 136 source_train-Loss: 0.9393 source_train-Acc: 0.6283, Cost 0.1 sec
+09-24 11:01:35 Epoch: 136 source_val-Loss: 3.7022 source_val-Acc: 0.1987, Cost 0.0 sec
+09-24 11:01:36 Epoch: 136 target_val-Loss: 1.9254 target_val-Acc: 0.4426, Cost 0.9 sec
+09-24 11:01:36 -----Epoch 137/299-----
+09-24 11:01:36 current lr: [0.001]
+09-24 11:01:36 Epoch: 137 source_train-Loss: 0.9259 source_train-Acc: 0.6228, Cost 0.2 sec
+09-24 11:01:36 Epoch: 137 source_val-Loss: 2.4249 source_val-Acc: 0.3797, Cost 0.0 sec
+09-24 11:01:37 Epoch: 137 target_val-Loss: 2.3558 target_val-Acc: 0.3936, Cost 0.9 sec
+09-24 11:01:37 -----Epoch 138/299-----
+09-24 11:01:37 current lr: [0.001]
+09-24 11:01:37 Epoch: 138 source_train-Loss: 0.8988 source_train-Acc: 0.6366, Cost 0.1 sec
+09-24 11:01:37 Epoch: 138 source_val-Loss: 3.5892 source_val-Acc: 0.2053, Cost 0.0 sec
+09-24 11:01:38 Epoch: 138 target_val-Loss: 2.3600 target_val-Acc: 0.4160, Cost 0.9 sec
+09-24 11:01:38 -----Epoch 139/299-----
+09-24 11:01:38 current lr: [0.001]
+09-24 11:01:38 Epoch: 139 source_train-Loss: 0.9498 source_train-Acc: 0.6145, Cost 0.1 sec
+09-24 11:01:38 Epoch: 139 source_val-Loss: 3.5231 source_val-Acc: 0.2097, Cost 0.0 sec
+09-24 11:01:39 Epoch: 139 target_val-Loss: 2.1296 target_val-Acc: 0.4062, Cost 0.9 sec
+09-24 11:01:39 -----Epoch 140/299-----
+09-24 11:01:39 current lr: [0.001]
+09-24 11:01:39 Epoch: 140 source_train-Loss: 0.9375 source_train-Acc: 0.6239, Cost 0.2 sec
+09-24 11:01:39 Epoch: 140 source_val-Loss: 16.5333 source_val-Acc: 0.1457, Cost 0.0 sec
+09-24 11:01:40 Epoch: 140 target_val-Loss: 2.1760 target_val-Acc: 0.4239, Cost 0.9 sec
+09-24 11:01:40 -----Epoch 141/299-----
+09-24 11:01:40 current lr: [0.001]
+09-24 11:01:40 Epoch: 141 source_train-Loss: 0.9208 source_train-Acc: 0.6300, Cost 0.1 sec
+09-24 11:01:40 Epoch: 141 source_val-Loss: 16.7547 source_val-Acc: 0.1435, Cost 0.0 sec
+09-24 11:01:41 Epoch: 141 target_val-Loss: 2.4845 target_val-Acc: 0.4080, Cost 0.9 sec
+09-24 11:01:41 -----Epoch 142/299-----
+09-24 11:01:41 current lr: [0.001]
+09-24 11:01:41 Epoch: 142 source_train-Loss: 0.9043 source_train-Acc: 0.6305, Cost 0.1 sec
+09-24 11:01:41 Epoch: 142 source_val-Loss: 12.0218 source_val-Acc: 0.1700, Cost 0.0 sec
+09-24 11:01:42 Epoch: 142 target_val-Loss: 2.5291 target_val-Acc: 0.3725, Cost 0.9 sec
+09-24 11:01:42 -----Epoch 143/299-----
+09-24 11:01:42 current lr: [0.001]
+09-24 11:01:42 Epoch: 143 source_train-Loss: 0.9198 source_train-Acc: 0.6333, Cost 0.1 sec
+09-24 11:01:42 Epoch: 143 source_val-Loss: 15.1404 source_val-Acc: 0.1722, Cost 0.0 sec
+09-24 11:01:43 Epoch: 143 target_val-Loss: 2.1946 target_val-Acc: 0.3922, Cost 0.9 sec
+09-24 11:01:43 -----Epoch 144/299-----
+09-24 11:01:43 current lr: [0.001]
+09-24 11:01:43 Epoch: 144 [1536/1808], Train Loss: 0.9745 Train Acc: 0.6126,1798.3 examples/sec 0.03 sec/batch
+09-24 11:01:43 Epoch: 144 source_train-Loss: 0.9177 source_train-Acc: 0.6416, Cost 0.1 sec
+09-24 11:01:44 Epoch: 144 source_val-Loss: 20.5165 source_val-Acc: 0.1435, Cost 0.0 sec
+09-24 11:01:44 Epoch: 144 target_val-Loss: 2.7926 target_val-Acc: 0.3772, Cost 0.8 sec
+09-24 11:01:44 -----Epoch 145/299-----
+09-24 11:01:44 current lr: [0.001]
+09-24 11:01:44 Epoch: 145 source_train-Loss: 0.9916 source_train-Acc: 0.6056, Cost 0.1 sec
+09-24 11:01:45 Epoch: 145 source_val-Loss: 9.2683 source_val-Acc: 0.2826, Cost 0.0 sec
+09-24 11:01:45 Epoch: 145 target_val-Loss: 2.2842 target_val-Acc: 0.4132, Cost 0.8 sec
+09-24 11:01:45 -----Epoch 146/299-----
+09-24 11:01:45 current lr: [0.001]
+09-24 11:01:45 Epoch: 146 source_train-Loss: 0.9253 source_train-Acc: 0.6200, Cost 0.1 sec
+09-24 11:01:45 Epoch: 146 source_val-Loss: 2.4842 source_val-Acc: 0.3532, Cost 0.0 sec
+09-24 11:01:46 Epoch: 146 target_val-Loss: 2.2085 target_val-Acc: 0.4608, Cost 0.9 sec
+09-24 11:01:46 save best model epoch 146, acc 0.4608
+09-24 11:01:46 -----Epoch 147/299-----
+09-24 11:01:46 current lr: [0.001]
+09-24 11:01:46 Epoch: 147 source_train-Loss: 0.8763 source_train-Acc: 0.6433, Cost 0.1 sec
+09-24 11:01:47 Epoch: 147 source_val-Loss: 9.3990 source_val-Acc: 0.2980, Cost 0.0 sec
+09-24 11:01:47 Epoch: 147 target_val-Loss: 1.8298 target_val-Acc: 0.4561, Cost 0.9 sec
+09-24 11:01:47 -----Epoch 148/299-----
+09-24 11:01:47 current lr: [0.001]
+09-24 11:01:48 Epoch: 148 source_train-Loss: 0.8600 source_train-Acc: 0.6416, Cost 0.1 sec
+09-24 11:01:48 Epoch: 148 source_val-Loss: 12.2844 source_val-Acc: 0.2472, Cost 0.0 sec
+09-24 11:01:49 Epoch: 148 target_val-Loss: 2.1913 target_val-Acc: 0.4206, Cost 0.9 sec
+09-24 11:01:49 -----Epoch 149/299-----
+09-24 11:01:49 current lr: [0.001]
+09-24 11:01:49 Epoch: 149 source_train-Loss: 0.8536 source_train-Acc: 0.6515, Cost 0.1 sec
+09-24 11:01:49 Epoch: 149 source_val-Loss: 16.0286 source_val-Acc: 0.2163, Cost 0.0 sec
+09-24 11:01:50 Epoch: 149 target_val-Loss: 2.1633 target_val-Acc: 0.4468, Cost 0.9 sec
+09-24 11:01:50 -----Epoch 150/299-----
+09-24 11:01:50 current lr: [1e-05]
+09-24 11:01:50 Epoch: 150 source_train-Loss: 0.8364 source_train-Acc: 0.6731, Cost 0.1 sec
+09-24 11:01:50 Epoch: 150 source_val-Loss: 1.0050 source_val-Acc: 0.5850, Cost 0.0 sec
+09-24 11:01:51 Epoch: 150 target_val-Loss: 2.2280 target_val-Acc: 0.4160, Cost 0.8 sec
+09-24 11:01:51 -----Epoch 151/299-----
+09-24 11:01:51 current lr: [0.0001]
+09-24 11:01:51 Epoch: 151 source_train-Loss: 0.8277 source_train-Acc: 0.6621, Cost 0.1 sec
+09-24 11:01:51 Epoch: 151 source_val-Loss: 0.7508 source_val-Acc: 0.6976, Cost 0.0 sec
+09-24 11:01:52 Epoch: 151 target_val-Loss: 2.2519 target_val-Acc: 0.4127, Cost 0.8 sec
+09-24 11:01:52 -----Epoch 152/299-----
+09-24 11:01:52 current lr: [0.0001]
+09-24 11:01:52 Epoch: 152 source_train-Loss: 0.8106 source_train-Acc: 0.6798, Cost 0.1 sec
+09-24 11:01:52 Epoch: 152 source_val-Loss: 1.3558 source_val-Acc: 0.5386, Cost 0.0 sec
+09-24 11:01:53 Epoch: 152 target_val-Loss: 2.2548 target_val-Acc: 0.4183, Cost 0.9 sec
+09-24 11:01:53 -----Epoch 153/299-----
+09-24 11:01:53 current lr: [0.0001]
+09-24 11:01:53 Epoch: 153 source_train-Loss: 0.8069 source_train-Acc: 0.6759, Cost 0.1 sec
+09-24 11:01:53 Epoch: 153 source_val-Loss: 0.6789 source_val-Acc: 0.7285, Cost 0.0 sec
+09-24 11:01:54 Epoch: 153 target_val-Loss: 2.2492 target_val-Acc: 0.4085, Cost 1.0 sec
+09-24 11:01:54 -----Epoch 154/299-----
+09-24 11:01:54 current lr: [0.0001]
+09-24 11:01:54 Epoch: 154 source_train-Loss: 0.8027 source_train-Acc: 0.6770, Cost 0.1 sec
+09-24 11:01:54 Epoch: 154 source_val-Loss: 5.0757 source_val-Acc: 0.3422, Cost 0.0 sec
+09-24 11:01:55 Epoch: 154 target_val-Loss: 2.2242 target_val-Acc: 0.4141, Cost 0.9 sec
+09-24 11:01:55 -----Epoch 155/299-----
+09-24 11:01:55 current lr: [0.0001]
+09-24 11:01:55 Epoch: 155 source_train-Loss: 0.7997 source_train-Acc: 0.6670, Cost 0.1 sec
+09-24 11:01:55 Epoch: 155 source_val-Loss: 0.7164 source_val-Acc: 0.7130, Cost 0.0 sec
+09-24 11:01:56 Epoch: 155 target_val-Loss: 2.3153 target_val-Acc: 0.4150, Cost 0.9 sec
+09-24 11:01:56 -----Epoch 156/299-----
+09-24 11:01:56 current lr: [0.0001]
+09-24 11:01:56 Epoch: 156 source_train-Loss: 0.8145 source_train-Acc: 0.6720, Cost 0.1 sec
+09-24 11:01:56 Epoch: 156 source_val-Loss: 0.8644 source_val-Acc: 0.6313, Cost 0.0 sec
+09-24 11:01:57 Epoch: 156 target_val-Loss: 2.2930 target_val-Acc: 0.4155, Cost 0.8 sec
+09-24 11:01:57 -----Epoch 157/299-----
+09-24 11:01:57 current lr: [0.0001]
+09-24 11:01:57 Epoch: 157 source_train-Loss: 0.7946 source_train-Acc: 0.6814, Cost 0.1 sec
+09-24 11:01:57 Epoch: 157 source_val-Loss: 0.6364 source_val-Acc: 0.7572, Cost 0.0 sec
+09-24 11:01:58 Epoch: 157 target_val-Loss: 2.2507 target_val-Acc: 0.4127, Cost 0.8 sec
+09-24 11:01:58 -----Epoch 158/299-----
+09-24 11:01:58 current lr: [0.0001]
+09-24 11:01:58 Epoch: 158 source_train-Loss: 0.7852 source_train-Acc: 0.6897, Cost 0.1 sec
+09-24 11:01:58 Epoch: 158 source_val-Loss: 1.3234 source_val-Acc: 0.5386, Cost 0.0 sec
+09-24 11:01:59 Epoch: 158 target_val-Loss: 2.2370 target_val-Acc: 0.4127, Cost 0.9 sec
+09-24 11:01:59 -----Epoch 159/299-----
+09-24 11:01:59 current lr: [0.0001]
+09-24 11:01:59 Epoch: 159 source_train-Loss: 0.8173 source_train-Acc: 0.6621, Cost 0.1 sec
+09-24 11:01:59 Epoch: 159 source_val-Loss: 0.8181 source_val-Acc: 0.6446, Cost 0.0 sec
+09-24 11:02:00 Epoch: 159 target_val-Loss: 2.3249 target_val-Acc: 0.4169, Cost 0.8 sec
+09-24 11:02:00 -----Epoch 160/299-----
+09-24 11:02:00 current lr: [0.0001]
+09-24 11:02:00 Epoch: 160 source_train-Loss: 0.7762 source_train-Acc: 0.6941, Cost 0.1 sec
+09-24 11:02:00 Epoch: 160 source_val-Loss: 0.7699 source_val-Acc: 0.7020, Cost 0.0 sec
+09-24 11:02:01 Epoch: 160 target_val-Loss: 2.3169 target_val-Acc: 0.4104, Cost 0.9 sec
+09-24 11:02:01 -----Epoch 161/299-----
+09-24 11:02:01 current lr: [0.0001]
+09-24 11:02:01 Epoch: 161 source_train-Loss: 0.7808 source_train-Acc: 0.6842, Cost 0.2 sec
+09-24 11:02:01 Epoch: 161 source_val-Loss: 0.6794 source_val-Acc: 0.7351, Cost 0.0 sec
+09-24 11:02:02 Epoch: 161 target_val-Loss: 2.2644 target_val-Acc: 0.4127, Cost 0.9 sec
+09-24 11:02:02 -----Epoch 162/299-----
+09-24 11:02:02 current lr: [0.0001]
+09-24 11:02:02 Epoch: 162 source_train-Loss: 0.8143 source_train-Acc: 0.6731, Cost 0.1 sec
+09-24 11:02:02 Epoch: 162 source_val-Loss: 0.7119 source_val-Acc: 0.7174, Cost 0.0 sec
+09-24 11:02:03 Epoch: 162 target_val-Loss: 2.2321 target_val-Acc: 0.4062, Cost 0.9 sec
+09-24 11:02:03 -----Epoch 163/299-----
+09-24 11:02:03 current lr: [0.0001]
+09-24 11:02:03 Epoch: 163 source_train-Loss: 0.7759 source_train-Acc: 0.6781, Cost 0.1 sec
+09-24 11:02:03 Epoch: 163 source_val-Loss: 0.7159 source_val-Acc: 0.7064, Cost 0.0 sec
+09-24 11:02:04 Epoch: 163 target_val-Loss: 2.2502 target_val-Acc: 0.4188, Cost 0.9 sec
+09-24 11:02:04 -----Epoch 164/299-----
+09-24 11:02:04 current lr: [0.0001]
+09-24 11:02:04 Epoch: 164 source_train-Loss: 0.7888 source_train-Acc: 0.6820, Cost 0.1 sec
+09-24 11:02:04 Epoch: 164 source_val-Loss: 0.7259 source_val-Acc: 0.6954, Cost 0.0 sec
+09-24 11:02:05 Epoch: 164 target_val-Loss: 2.2750 target_val-Acc: 0.4253, Cost 0.8 sec
+09-24 11:02:05 -----Epoch 165/299-----
+09-24 11:02:05 current lr: [0.0001]
+09-24 11:02:05 Epoch: 165 [960/1808], Train Loss: 0.8252 Train Acc: 0.6660,1720.9 examples/sec 0.04 sec/batch
+09-24 11:02:05 Epoch: 165 source_train-Loss: 0.7729 source_train-Acc: 0.6836, Cost 0.1 sec
+09-24 11:02:05 Epoch: 165 source_val-Loss: 0.8514 source_val-Acc: 0.6711, Cost 0.0 sec
+09-24 11:02:06 Epoch: 165 target_val-Loss: 2.2794 target_val-Acc: 0.4225, Cost 1.0 sec
+09-24 11:02:06 -----Epoch 166/299-----
+09-24 11:02:06 current lr: [0.0001]
+09-24 11:02:06 Epoch: 166 source_train-Loss: 0.8078 source_train-Acc: 0.6886, Cost 0.2 sec
+09-24 11:02:06 Epoch: 166 source_val-Loss: 1.1365 source_val-Acc: 0.6004, Cost 0.0 sec
+09-24 11:02:07 Epoch: 166 target_val-Loss: 2.2853 target_val-Acc: 0.4272, Cost 1.0 sec
+09-24 11:02:07 -----Epoch 167/299-----
+09-24 11:02:07 current lr: [0.0001]
+09-24 11:02:08 Epoch: 167 source_train-Loss: 0.7660 source_train-Acc: 0.6892, Cost 0.1 sec
+09-24 11:02:08 Epoch: 167 source_val-Loss: 4.4010 source_val-Acc: 0.3466, Cost 0.0 sec
+09-24 11:02:09 Epoch: 167 target_val-Loss: 2.2475 target_val-Acc: 0.4234, Cost 1.0 sec
+09-24 11:02:09 -----Epoch 168/299-----
+09-24 11:02:09 current lr: [0.0001]
+09-24 11:02:09 Epoch: 168 source_train-Loss: 0.7922 source_train-Acc: 0.6814, Cost 0.2 sec
+09-24 11:02:09 Epoch: 168 source_val-Loss: 6.1883 source_val-Acc: 0.3333, Cost 0.0 sec
+09-24 11:02:10 Epoch: 168 target_val-Loss: 2.2952 target_val-Acc: 0.4155, Cost 1.0 sec
+09-24 11:02:10 -----Epoch 169/299-----
+09-24 11:02:10 current lr: [0.0001]
+09-24 11:02:10 Epoch: 169 source_train-Loss: 0.7906 source_train-Acc: 0.6864, Cost 0.2 sec
+09-24 11:02:10 Epoch: 169 source_val-Loss: 1.4648 source_val-Acc: 0.5121, Cost 0.0 sec
+09-24 11:02:11 Epoch: 169 target_val-Loss: 2.3135 target_val-Acc: 0.4234, Cost 0.8 sec
+09-24 11:02:11 -----Epoch 170/299-----
+09-24 11:02:11 current lr: [0.0001]
+09-24 11:02:11 Epoch: 170 source_train-Loss: 0.7912 source_train-Acc: 0.6659, Cost 0.1 sec
+09-24 11:02:11 Epoch: 170 source_val-Loss: 0.6294 source_val-Acc: 0.7550, Cost 0.0 sec
+09-24 11:02:12 Epoch: 170 target_val-Loss: 2.2616 target_val-Acc: 0.4248, Cost 0.8 sec
+09-24 11:02:12 -----Epoch 171/299-----
+09-24 11:02:12 current lr: [0.0001]
+09-24 11:02:12 Epoch: 171 source_train-Loss: 0.7745 source_train-Acc: 0.6941, Cost 0.1 sec
+09-24 11:02:12 Epoch: 171 source_val-Loss: 0.8010 source_val-Acc: 0.6777, Cost 0.0 sec
+09-24 11:02:13 Epoch: 171 target_val-Loss: 2.2588 target_val-Acc: 0.4276, Cost 0.9 sec
+09-24 11:02:13 -----Epoch 172/299-----
+09-24 11:02:13 current lr: [0.0001]
+09-24 11:02:13 Epoch: 172 source_train-Loss: 0.8009 source_train-Acc: 0.6726, Cost 0.2 sec
+09-24 11:02:13 Epoch: 172 source_val-Loss: 0.7945 source_val-Acc: 0.6733, Cost 0.0 sec
+09-24 11:02:14 Epoch: 172 target_val-Loss: 2.2795 target_val-Acc: 0.4216, Cost 0.9 sec
+09-24 11:02:14 -----Epoch 173/299-----
+09-24 11:02:14 current lr: [0.0001]
+09-24 11:02:14 Epoch: 173 source_train-Loss: 0.7929 source_train-Acc: 0.6908, Cost 0.1 sec
+09-24 11:02:14 Epoch: 173 source_val-Loss: 0.9700 source_val-Acc: 0.6336, Cost 0.0 sec
+09-24 11:02:15 Epoch: 173 target_val-Loss: 2.3165 target_val-Acc: 0.4192, Cost 0.8 sec
+09-24 11:02:15 -----Epoch 174/299-----
+09-24 11:02:15 current lr: [0.0001]
+09-24 11:02:15 Epoch: 174 source_train-Loss: 0.7639 source_train-Acc: 0.6886, Cost 0.2 sec
+09-24 11:02:15 Epoch: 174 source_val-Loss: 0.7785 source_val-Acc: 0.6711, Cost 0.0 sec
+09-24 11:02:16 Epoch: 174 target_val-Loss: 2.3459 target_val-Acc: 0.4248, Cost 1.0 sec
+09-24 11:02:16 -----Epoch 175/299-----
+09-24 11:02:16 current lr: [0.0001]
+09-24 11:02:16 Epoch: 175 source_train-Loss: 0.7860 source_train-Acc: 0.6903, Cost 0.1 sec
+09-24 11:02:16 Epoch: 175 source_val-Loss: 3.0867 source_val-Acc: 0.4238, Cost 0.0 sec
+09-24 11:02:17 Epoch: 175 target_val-Loss: 2.2479 target_val-Acc: 0.4351, Cost 0.9 sec
+09-24 11:02:17 -----Epoch 176/299-----
+09-24 11:02:17 current lr: [0.0001]
+09-24 11:02:17 Epoch: 176 source_train-Loss: 0.7904 source_train-Acc: 0.6947, Cost 0.1 sec
+09-24 11:02:17 Epoch: 176 source_val-Loss: 3.5703 source_val-Acc: 0.3753, Cost 0.0 sec
+09-24 11:02:18 Epoch: 176 target_val-Loss: 2.3383 target_val-Acc: 0.4174, Cost 0.8 sec
+09-24 11:02:18 -----Epoch 177/299-----
+09-24 11:02:18 current lr: [0.0001]
+09-24 11:02:18 Epoch: 177 source_train-Loss: 0.7842 source_train-Acc: 0.6892, Cost 0.1 sec
+09-24 11:02:18 Epoch: 177 source_val-Loss: 0.7632 source_val-Acc: 0.7020, Cost 0.0 sec
+09-24 11:02:19 Epoch: 177 target_val-Loss: 2.2646 target_val-Acc: 0.4244, Cost 0.9 sec
+09-24 11:02:19 -----Epoch 178/299-----
+09-24 11:02:19 current lr: [0.0001]
+09-24 11:02:19 Epoch: 178 source_train-Loss: 0.7860 source_train-Acc: 0.6825, Cost 0.2 sec
+09-24 11:02:19 Epoch: 178 source_val-Loss: 2.4096 source_val-Acc: 0.4503, Cost 0.0 sec
+09-24 11:02:20 Epoch: 178 target_val-Loss: 2.2884 target_val-Acc: 0.4230, Cost 0.8 sec
+09-24 11:02:20 -----Epoch 179/299-----
+09-24 11:02:20 current lr: [0.0001]
+09-24 11:02:20 Epoch: 179 source_train-Loss: 0.7711 source_train-Acc: 0.6853, Cost 0.1 sec
+09-24 11:02:20 Epoch: 179 source_val-Loss: 1.6918 source_val-Acc: 0.4680, Cost 0.0 sec
+09-24 11:02:21 Epoch: 179 target_val-Loss: 2.3613 target_val-Acc: 0.4164, Cost 0.8 sec
+09-24 11:02:21 -----Epoch 180/299-----
+09-24 11:02:21 current lr: [0.0001]
+09-24 11:02:21 Epoch: 180 source_train-Loss: 0.7966 source_train-Acc: 0.6892, Cost 0.2 sec
+09-24 11:02:21 Epoch: 180 source_val-Loss: 1.6248 source_val-Acc: 0.4702, Cost 0.0 sec
+09-24 11:02:22 Epoch: 180 target_val-Loss: 2.3094 target_val-Acc: 0.4169, Cost 0.9 sec
+09-24 11:02:22 -----Epoch 181/299-----
+09-24 11:02:22 current lr: [0.0001]
+09-24 11:02:22 Epoch: 181 source_train-Loss: 0.7471 source_train-Acc: 0.6986, Cost 0.1 sec
+09-24 11:02:22 Epoch: 181 source_val-Loss: 1.3560 source_val-Acc: 0.5232, Cost 0.0 sec
+09-24 11:02:23 Epoch: 181 target_val-Loss: 2.3823 target_val-Acc: 0.4150, Cost 0.8 sec
+09-24 11:02:23 -----Epoch 182/299-----
+09-24 11:02:23 current lr: [0.0001]
+09-24 11:02:23 Epoch: 182 source_train-Loss: 0.7761 source_train-Acc: 0.6847, Cost 0.1 sec
+09-24 11:02:23 Epoch: 182 source_val-Loss: 0.6415 source_val-Acc: 0.7439, Cost 0.0 sec
+09-24 11:02:24 Epoch: 182 target_val-Loss: 2.3157 target_val-Acc: 0.4188, Cost 0.8 sec
+09-24 11:02:24 -----Epoch 183/299-----
+09-24 11:02:24 current lr: [0.0001]
+09-24 11:02:24 Epoch: 183 source_train-Loss: 0.7812 source_train-Acc: 0.6825, Cost 0.1 sec
+09-24 11:02:24 Epoch: 183 source_val-Loss: 4.5007 source_val-Acc: 0.3466, Cost 0.0 sec
+09-24 11:02:25 Epoch: 183 target_val-Loss: 2.3545 target_val-Acc: 0.4225, Cost 0.9 sec
+09-24 11:02:25 -----Epoch 184/299-----
+09-24 11:02:25 current lr: [0.0001]
+09-24 11:02:25 Epoch: 184 source_train-Loss: 0.7537 source_train-Acc: 0.6963, Cost 0.1 sec
+09-24 11:02:25 Epoch: 184 source_val-Loss: 0.7131 source_val-Acc: 0.7196, Cost 0.0 sec
+09-24 11:02:27 Epoch: 184 target_val-Loss: 2.3452 target_val-Acc: 0.4239, Cost 1.0 sec
+09-24 11:02:27 -----Epoch 185/299-----
+09-24 11:02:27 current lr: [0.0001]
+09-24 11:02:27 Epoch: 185 source_train-Loss: 0.7736 source_train-Acc: 0.6930, Cost 0.1 sec
+09-24 11:02:27 Epoch: 185 source_val-Loss: 0.8929 source_val-Acc: 0.6424, Cost 0.0 sec
+09-24 11:02:28 Epoch: 185 target_val-Loss: 2.3370 target_val-Acc: 0.4192, Cost 0.9 sec
+09-24 11:02:28 -----Epoch 186/299-----
+09-24 11:02:28 current lr: [0.0001]
+09-24 11:02:28 Epoch: 186 [384/1808], Train Loss: 0.7813 Train Acc: 0.6873,1666.6 examples/sec 0.04 sec/batch
+09-24 11:02:28 Epoch: 186 source_train-Loss: 0.7713 source_train-Acc: 0.6975, Cost 0.1 sec
+09-24 11:02:28 Epoch: 186 source_val-Loss: 10.4486 source_val-Acc: 0.2958, Cost 0.0 sec
+09-24 11:02:29 Epoch: 186 target_val-Loss: 2.2384 target_val-Acc: 0.4281, Cost 1.0 sec
+09-24 11:02:29 -----Epoch 187/299-----
+09-24 11:02:29 current lr: [0.0001]
+09-24 11:02:29 Epoch: 187 source_train-Loss: 0.7467 source_train-Acc: 0.7024, Cost 0.1 sec
+09-24 11:02:29 Epoch: 187 source_val-Loss: 0.8380 source_val-Acc: 0.6645, Cost 0.0 sec
+09-24 11:02:30 Epoch: 187 target_val-Loss: 2.3761 target_val-Acc: 0.4150, Cost 0.9 sec
+09-24 11:02:30 -----Epoch 188/299-----
+09-24 11:02:30 current lr: [0.0001]
+09-24 11:02:30 Epoch: 188 source_train-Loss: 0.7673 source_train-Acc: 0.6914, Cost 0.1 sec
+09-24 11:02:30 Epoch: 188 source_val-Loss: 1.3126 source_val-Acc: 0.5254, Cost 0.0 sec
+09-24 11:02:31 Epoch: 188 target_val-Loss: 2.3228 target_val-Acc: 0.4295, Cost 0.9 sec
+09-24 11:02:31 -----Epoch 189/299-----
+09-24 11:02:31 current lr: [0.0001]
+09-24 11:02:31 Epoch: 189 source_train-Loss: 0.7733 source_train-Acc: 0.6847, Cost 0.2 sec
+09-24 11:02:31 Epoch: 189 source_val-Loss: 0.8040 source_val-Acc: 0.6645, Cost 0.0 sec
+09-24 11:02:32 Epoch: 189 target_val-Loss: 2.2833 target_val-Acc: 0.4267, Cost 0.9 sec
+09-24 11:02:32 -----Epoch 190/299-----
+09-24 11:02:32 current lr: [0.0001]
+09-24 11:02:32 Epoch: 190 source_train-Loss: 0.7516 source_train-Acc: 0.6925, Cost 0.1 sec
+09-24 11:02:32 Epoch: 190 source_val-Loss: 1.5941 source_val-Acc: 0.5099, Cost 0.0 sec
+09-24 11:02:33 Epoch: 190 target_val-Loss: 2.3896 target_val-Acc: 0.4258, Cost 0.9 sec
+09-24 11:02:33 -----Epoch 191/299-----
+09-24 11:02:33 current lr: [0.0001]
+09-24 11:02:33 Epoch: 191 source_train-Loss: 0.7707 source_train-Acc: 0.6886, Cost 0.1 sec
+09-24 11:02:33 Epoch: 191 source_val-Loss: 2.2552 source_val-Acc: 0.4636, Cost 0.0 sec
+09-24 11:02:34 Epoch: 191 target_val-Loss: 2.3593 target_val-Acc: 0.4258, Cost 0.9 sec
+09-24 11:02:34 -----Epoch 192/299-----
+09-24 11:02:34 current lr: [0.0001]
+09-24 11:02:34 Epoch: 192 source_train-Loss: 0.7805 source_train-Acc: 0.6952, Cost 0.1 sec
+09-24 11:02:34 Epoch: 192 source_val-Loss: 2.6641 source_val-Acc: 0.4283, Cost 0.0 sec
+09-24 11:02:35 Epoch: 192 target_val-Loss: 2.2560 target_val-Acc: 0.4384, Cost 1.1 sec
+09-24 11:02:35 -----Epoch 193/299-----
+09-24 11:02:35 current lr: [0.0001]
+09-24 11:02:35 Epoch: 193 source_train-Loss: 0.7656 source_train-Acc: 0.6958, Cost 0.1 sec
+09-24 11:02:35 Epoch: 193 source_val-Loss: 3.0892 source_val-Acc: 0.4040, Cost 0.0 sec
+09-24 11:02:36 Epoch: 193 target_val-Loss: 2.2022 target_val-Acc: 0.4309, Cost 1.0 sec
+09-24 11:02:36 -----Epoch 194/299-----
+09-24 11:02:36 current lr: [0.0001]
+09-24 11:02:37 Epoch: 194 source_train-Loss: 0.7334 source_train-Acc: 0.7069, Cost 0.2 sec
+09-24 11:02:37 Epoch: 194 source_val-Loss: 8.0171 source_val-Acc: 0.3113, Cost 0.0 sec
+09-24 11:02:38 Epoch: 194 target_val-Loss: 2.2534 target_val-Acc: 0.4323, Cost 1.0 sec
+09-24 11:02:38 -----Epoch 195/299-----
+09-24 11:02:38 current lr: [0.0001]
+09-24 11:02:38 Epoch: 195 source_train-Loss: 0.7726 source_train-Acc: 0.7013, Cost 0.1 sec
+09-24 11:02:38 Epoch: 195 source_val-Loss: 0.6109 source_val-Acc: 0.7682, Cost 0.0 sec
+09-24 11:02:39 Epoch: 195 target_val-Loss: 2.2599 target_val-Acc: 0.4388, Cost 0.9 sec
+09-24 11:02:39 -----Epoch 196/299-----
+09-24 11:02:39 current lr: [0.0001]
+09-24 11:02:39 Epoch: 196 source_train-Loss: 0.7704 source_train-Acc: 0.6947, Cost 0.1 sec
+09-24 11:02:39 Epoch: 196 source_val-Loss: 1.1269 source_val-Acc: 0.5651, Cost 0.0 sec
+09-24 11:02:40 Epoch: 196 target_val-Loss: 2.2798 target_val-Acc: 0.4374, Cost 0.9 sec
+09-24 11:02:40 -----Epoch 197/299-----
+09-24 11:02:40 current lr: [0.0001]
+09-24 11:02:40 Epoch: 197 source_train-Loss: 0.7435 source_train-Acc: 0.6986, Cost 0.1 sec
+09-24 11:02:40 Epoch: 197 source_val-Loss: 3.5889 source_val-Acc: 0.3907, Cost 0.0 sec
+09-24 11:02:41 Epoch: 197 target_val-Loss: 2.2881 target_val-Acc: 0.4407, Cost 0.9 sec
+09-24 11:02:41 -----Epoch 198/299-----
+09-24 11:02:41 current lr: [0.0001]
+09-24 11:02:41 Epoch: 198 source_train-Loss: 0.7485 source_train-Acc: 0.7091, Cost 0.2 sec
+09-24 11:02:41 Epoch: 198 source_val-Loss: 0.6541 source_val-Acc: 0.7241, Cost 0.0 sec
+09-24 11:02:42 Epoch: 198 target_val-Loss: 2.2872 target_val-Acc: 0.4393, Cost 1.1 sec
+09-24 11:02:42 -----Epoch 199/299-----
+09-24 11:02:42 current lr: [0.0001]
+09-24 11:02:43 Epoch: 199 source_train-Loss: 0.7716 source_train-Acc: 0.6941, Cost 0.7 sec
+09-24 11:02:43 Epoch: 199 source_val-Loss: 0.8995 source_val-Acc: 0.6446, Cost 0.1 sec
+09-24 11:02:48 Epoch: 199 target_val-Loss: 2.2586 target_val-Acc: 0.4482, Cost 5.3 sec
+09-24 11:02:48 -----Epoch 200/299-----
+09-24 11:02:48 current lr: [0.0001]
+09-24 11:02:49 Epoch: 200 source_train-Loss: 0.7439 source_train-Acc: 0.6919, Cost 0.8 sec
+09-24 11:02:49 Epoch: 200 source_val-Loss: 0.7071 source_val-Acc: 0.6998, Cost 0.1 sec
+09-24 11:02:55 Epoch: 200 target_val-Loss: 2.3965 target_val-Acc: 0.4272, Cost 5.5 sec
+09-24 11:02:55 -----Epoch 201/299-----
+09-24 11:02:55 current lr: [0.0001]
+09-24 11:02:55 Epoch: 201 source_train-Loss: 0.7415 source_train-Acc: 0.6930, Cost 0.8 sec
+09-24 11:02:55 Epoch: 201 source_val-Loss: 2.1272 source_val-Acc: 0.4746, Cost 0.1 sec
+09-24 11:03:01 Epoch: 201 target_val-Loss: 2.3260 target_val-Acc: 0.4444, Cost 5.5 sec
+09-24 11:03:01 -----Epoch 202/299-----
+09-24 11:03:01 current lr: [0.0001]
+09-24 11:03:02 Epoch: 202 source_train-Loss: 0.7604 source_train-Acc: 0.6963, Cost 0.8 sec
+09-24 11:03:02 Epoch: 202 source_val-Loss: 2.0296 source_val-Acc: 0.4901, Cost 0.1 sec
+09-24 11:03:07 Epoch: 202 target_val-Loss: 2.3120 target_val-Acc: 0.4295, Cost 5.5 sec
+09-24 11:03:07 -----Epoch 203/299-----
+09-24 11:03:07 current lr: [0.0001]
+09-24 11:03:08 Epoch: 203 source_train-Loss: 0.7370 source_train-Acc: 0.6969, Cost 0.8 sec
+09-24 11:03:08 Epoch: 203 source_val-Loss: 1.0803 source_val-Acc: 0.5982, Cost 0.1 sec
+09-24 11:03:14 Epoch: 203 target_val-Loss: 2.3209 target_val-Acc: 0.4295, Cost 5.9 sec
+09-24 11:03:14 -----Epoch 204/299-----
+09-24 11:03:14 current lr: [0.0001]
+09-24 11:03:15 Epoch: 204 source_train-Loss: 0.7380 source_train-Acc: 0.6980, Cost 0.8 sec
+09-24 11:03:15 Epoch: 204 source_val-Loss: 1.2419 source_val-Acc: 0.5475, Cost 0.1 sec
+09-24 11:03:22 Epoch: 204 target_val-Loss: 2.3570 target_val-Acc: 0.4356, Cost 6.5 sec
+09-24 11:03:22 -----Epoch 205/299-----
+09-24 11:03:22 current lr: [0.0001]
+09-24 11:03:22 Epoch: 205 source_train-Loss: 0.7517 source_train-Acc: 0.7096, Cost 0.8 sec
+09-24 11:03:23 Epoch: 205 source_val-Loss: 0.6122 source_val-Acc: 0.7638, Cost 0.1 sec
+09-24 11:03:28 Epoch: 205 target_val-Loss: 2.4366 target_val-Acc: 0.4304, Cost 5.8 sec
+09-24 11:03:28 -----Epoch 206/299-----
+09-24 11:03:28 current lr: [0.0001]
+09-24 11:03:29 Epoch: 206 [1664/1808], Train Loss: 0.7580 Train Acc: 0.6960,609.3 examples/sec 0.10 sec/batch
+09-24 11:03:29 Epoch: 206 source_train-Loss: 0.7763 source_train-Acc: 0.6842, Cost 0.9 sec
+09-24 11:03:29 Epoch: 206 source_val-Loss: 0.8286 source_val-Acc: 0.6578, Cost 0.2 sec
+09-24 11:03:35 Epoch: 206 target_val-Loss: 2.4236 target_val-Acc: 0.4216, Cost 6.0 sec
+09-24 11:03:35 -----Epoch 207/299-----
+09-24 11:03:35 current lr: [0.0001]
+09-24 11:03:36 Epoch: 207 source_train-Loss: 0.7785 source_train-Acc: 0.6897, Cost 0.9 sec
+09-24 11:03:36 Epoch: 207 source_val-Loss: 2.9640 source_val-Acc: 0.4128, Cost 0.1 sec
+09-24 11:03:43 Epoch: 207 target_val-Loss: 2.3577 target_val-Acc: 0.4300, Cost 6.3 sec
+09-24 11:03:43 -----Epoch 208/299-----
+09-24 11:03:43 current lr: [0.0001]
+09-24 11:03:43 Epoch: 208 source_train-Loss: 0.7636 source_train-Acc: 0.6941, Cost 0.9 sec
+09-24 11:03:44 Epoch: 208 source_val-Loss: 1.3553 source_val-Acc: 0.5143, Cost 0.1 sec
+09-24 11:03:50 Epoch: 208 target_val-Loss: 2.2832 target_val-Acc: 0.4253, Cost 6.1 sec
+09-24 11:03:50 -----Epoch 209/299-----
+09-24 11:03:50 current lr: [0.0001]
+09-24 11:03:51 Epoch: 209 source_train-Loss: 0.7442 source_train-Acc: 0.6991, Cost 0.9 sec
+09-24 11:03:51 Epoch: 209 source_val-Loss: 0.6277 source_val-Acc: 0.7550, Cost 0.2 sec
+09-24 11:03:57 Epoch: 209 target_val-Loss: 2.3034 target_val-Acc: 0.4412, Cost 6.7 sec
+09-24 11:03:57 -----Epoch 210/299-----
+09-24 11:03:57 current lr: [0.0001]
+09-24 11:03:58 Epoch: 210 source_train-Loss: 0.7541 source_train-Acc: 0.6875, Cost 0.8 sec
+09-24 11:03:58 Epoch: 210 source_val-Loss: 1.5856 source_val-Acc: 0.5121, Cost 0.2 sec
+09-24 11:04:05 Epoch: 210 target_val-Loss: 2.3609 target_val-Acc: 0.4211, Cost 6.5 sec
+09-24 11:04:05 -----Epoch 211/299-----
+09-24 11:04:05 current lr: [0.0001]
+09-24 11:04:06 Epoch: 211 source_train-Loss: 0.7541 source_train-Acc: 0.6952, Cost 1.0 sec
+09-24 11:04:06 Epoch: 211 source_val-Loss: 3.1049 source_val-Acc: 0.4062, Cost 0.1 sec
+09-24 11:04:12 Epoch: 211 target_val-Loss: 2.3710 target_val-Acc: 0.4286, Cost 6.1 sec
+09-24 11:04:12 -----Epoch 212/299-----
+09-24 11:04:12 current lr: [0.0001]
+09-24 11:04:13 Epoch: 212 source_train-Loss: 0.7527 source_train-Acc: 0.7002, Cost 0.9 sec
+09-24 11:04:13 Epoch: 212 source_val-Loss: 4.3712 source_val-Acc: 0.3576, Cost 0.1 sec
+09-24 11:04:19 Epoch: 212 target_val-Loss: 2.2834 target_val-Acc: 0.4440, Cost 6.3 sec
+09-24 11:04:19 -----Epoch 213/299-----
+09-24 11:04:20 current lr: [0.0001]
+09-24 11:04:20 Epoch: 213 source_train-Loss: 0.7473 source_train-Acc: 0.6925, Cost 0.8 sec
+09-24 11:04:20 Epoch: 213 source_val-Loss: 1.0394 source_val-Acc: 0.6159, Cost 0.1 sec
+09-24 11:04:27 Epoch: 213 target_val-Loss: 2.3050 target_val-Acc: 0.4323, Cost 6.2 sec
+09-24 11:04:27 -----Epoch 214/299-----
+09-24 11:04:27 current lr: [0.0001]
+09-24 11:04:27 Epoch: 214 source_train-Loss: 0.7508 source_train-Acc: 0.6881, Cost 0.9 sec
+09-24 11:04:28 Epoch: 214 source_val-Loss: 3.9506 source_val-Acc: 0.3731, Cost 0.1 sec
+09-24 11:04:34 Epoch: 214 target_val-Loss: 2.3533 target_val-Acc: 0.4370, Cost 6.0 sec
+09-24 11:04:34 -----Epoch 215/299-----
+09-24 11:04:34 current lr: [0.0001]
+09-24 11:04:34 Epoch: 215 source_train-Loss: 0.7709 source_train-Acc: 0.6886, Cost 0.9 sec
+09-24 11:04:35 Epoch: 215 source_val-Loss: 1.5445 source_val-Acc: 0.4857, Cost 0.2 sec
+09-24 11:04:41 Epoch: 215 target_val-Loss: 2.2638 target_val-Acc: 0.4300, Cost 6.1 sec
+09-24 11:04:41 -----Epoch 216/299-----
+09-24 11:04:41 current lr: [0.0001]
+09-24 11:04:42 Epoch: 216 source_train-Loss: 0.7600 source_train-Acc: 0.6975, Cost 1.0 sec
+09-24 11:04:42 Epoch: 216 source_val-Loss: 0.5881 source_val-Acc: 0.7704, Cost 0.1 sec
+09-24 11:04:48 Epoch: 216 target_val-Loss: 2.4021 target_val-Acc: 0.4337, Cost 6.1 sec
+09-24 11:04:48 -----Epoch 217/299-----
+09-24 11:04:48 current lr: [0.0001]
+09-24 11:04:49 Epoch: 217 source_train-Loss: 0.7443 source_train-Acc: 0.6914, Cost 0.9 sec
+09-24 11:04:49 Epoch: 217 source_val-Loss: 2.2441 source_val-Acc: 0.4768, Cost 0.1 sec
+09-24 11:04:55 Epoch: 217 target_val-Loss: 2.3159 target_val-Acc: 0.4360, Cost 6.3 sec
+09-24 11:04:55 -----Epoch 218/299-----
+09-24 11:04:55 current lr: [0.0001]
+09-24 11:04:56 Epoch: 218 source_train-Loss: 0.7468 source_train-Acc: 0.7063, Cost 0.8 sec
+09-24 11:04:56 Epoch: 218 source_val-Loss: 0.8005 source_val-Acc: 0.6645, Cost 0.1 sec
+09-24 11:05:02 Epoch: 218 target_val-Loss: 2.3405 target_val-Acc: 0.4323, Cost 5.7 sec
+09-24 11:05:02 -----Epoch 219/299-----
+09-24 11:05:02 current lr: [0.0001]
+09-24 11:05:03 Epoch: 219 source_train-Loss: 0.7525 source_train-Acc: 0.6925, Cost 0.9 sec
+09-24 11:05:03 Epoch: 219 source_val-Loss: 1.4357 source_val-Acc: 0.5188, Cost 0.2 sec
+09-24 11:05:09 Epoch: 219 target_val-Loss: 2.3052 target_val-Acc: 0.4505, Cost 5.8 sec
+09-24 11:05:09 -----Epoch 220/299-----
+09-24 11:05:09 current lr: [0.0001]
+09-24 11:05:10 Epoch: 220 source_train-Loss: 0.7473 source_train-Acc: 0.6919, Cost 0.8 sec
+09-24 11:05:10 Epoch: 220 source_val-Loss: 2.7156 source_val-Acc: 0.4371, Cost 0.1 sec
+09-24 11:05:15 Epoch: 220 target_val-Loss: 2.3183 target_val-Acc: 0.4379, Cost 5.4 sec
+09-24 11:05:15 -----Epoch 221/299-----
+09-24 11:05:15 current lr: [0.0001]
+09-24 11:05:16 Epoch: 221 source_train-Loss: 0.7639 source_train-Acc: 0.7129, Cost 0.8 sec
+09-24 11:05:16 Epoch: 221 source_val-Loss: 0.7711 source_val-Acc: 0.6645, Cost 0.1 sec
+09-24 11:05:21 Epoch: 221 target_val-Loss: 2.2602 target_val-Acc: 0.4388, Cost 4.9 sec
+09-24 11:05:21 -----Epoch 222/299-----
+09-24 11:05:21 current lr: [0.0001]
+09-24 11:05:22 Epoch: 222 source_train-Loss: 0.7310 source_train-Acc: 0.6941, Cost 0.8 sec
+09-24 11:05:22 Epoch: 222 source_val-Loss: 1.2167 source_val-Acc: 0.5475, Cost 0.1 sec
+09-24 11:05:27 Epoch: 222 target_val-Loss: 2.3228 target_val-Acc: 0.4528, Cost 5.4 sec
+09-24 11:05:27 -----Epoch 223/299-----
+09-24 11:05:27 current lr: [0.0001]
+09-24 11:05:28 Epoch: 223 source_train-Loss: 0.7495 source_train-Acc: 0.7058, Cost 0.9 sec
+09-24 11:05:28 Epoch: 223 source_val-Loss: 1.4312 source_val-Acc: 0.5143, Cost 0.2 sec
+09-24 11:05:31 Epoch: 223 target_val-Loss: 2.3424 target_val-Acc: 0.4491, Cost 2.4 sec
+09-24 11:05:31 -----Epoch 224/299-----
+09-24 11:05:31 current lr: [0.0001]
+09-24 11:05:31 Epoch: 224 source_train-Loss: 0.7329 source_train-Acc: 0.7013, Cost 0.1 sec
+09-24 11:05:31 Epoch: 224 source_val-Loss: 3.6962 source_val-Acc: 0.3951, Cost 0.0 sec
+09-24 11:05:32 Epoch: 224 target_val-Loss: 2.3037 target_val-Acc: 0.4519, Cost 0.9 sec
+09-24 11:05:32 -----Epoch 225/299-----
+09-24 11:05:32 current lr: [0.0001]
+09-24 11:05:32 Epoch: 225 source_train-Loss: 0.7376 source_train-Acc: 0.6925, Cost 0.2 sec
+09-24 11:05:32 Epoch: 225 source_val-Loss: 1.4078 source_val-Acc: 0.5232, Cost 0.0 sec
+09-24 11:05:33 Epoch: 225 target_val-Loss: 2.3296 target_val-Acc: 0.4356, Cost 0.8 sec
+09-24 11:05:33 -----Epoch 226/299-----
+09-24 11:05:33 current lr: [0.0001]
+09-24 11:05:33 Epoch: 226 source_train-Loss: 0.7348 source_train-Acc: 0.7052, Cost 0.1 sec
+09-24 11:05:33 Epoch: 226 source_val-Loss: 1.4507 source_val-Acc: 0.5077, Cost 0.0 sec
+09-24 11:05:34 Epoch: 226 target_val-Loss: 2.3757 target_val-Acc: 0.4281, Cost 0.8 sec
+09-24 11:05:34 -----Epoch 227/299-----
+09-24 11:05:34 current lr: [0.0001]
+09-24 11:05:34 Epoch: 227 [1088/1808], Train Loss: 0.7495 Train Acc: 0.6972,299.8 examples/sec 0.21 sec/batch
+09-24 11:05:34 Epoch: 227 source_train-Loss: 0.7313 source_train-Acc: 0.7102, Cost 0.1 sec
+09-24 11:05:34 Epoch: 227 source_val-Loss: 5.2741 source_val-Acc: 0.3554, Cost 0.0 sec
+09-24 11:05:35 Epoch: 227 target_val-Loss: 2.3740 target_val-Acc: 0.4346, Cost 0.8 sec
+09-24 11:05:35 -----Epoch 228/299-----
+09-24 11:05:35 current lr: [0.0001]
+09-24 11:05:35 Epoch: 228 source_train-Loss: 0.7470 source_train-Acc: 0.7085, Cost 0.1 sec
+09-24 11:05:35 Epoch: 228 source_val-Loss: 2.8936 source_val-Acc: 0.4415, Cost 0.0 sec
+09-24 11:05:36 Epoch: 228 target_val-Loss: 2.3064 target_val-Acc: 0.4482, Cost 1.1 sec
+09-24 11:05:36 -----Epoch 229/299-----
+09-24 11:05:36 current lr: [0.0001]
+09-24 11:05:37 Epoch: 229 source_train-Loss: 0.7069 source_train-Acc: 0.7024, Cost 0.8 sec
+09-24 11:05:37 Epoch: 229 source_val-Loss: 0.6979 source_val-Acc: 0.7219, Cost 0.1 sec
+09-24 11:05:43 Epoch: 229 target_val-Loss: 2.3909 target_val-Acc: 0.4384, Cost 5.9 sec
+09-24 11:05:43 -----Epoch 230/299-----
+09-24 11:05:43 current lr: [0.0001]
+09-24 11:05:44 Epoch: 230 source_train-Loss: 0.7435 source_train-Acc: 0.7041, Cost 0.8 sec
+09-24 11:05:44 Epoch: 230 source_val-Loss: 1.0788 source_val-Acc: 0.5960, Cost 0.1 sec
+09-24 11:05:50 Epoch: 230 target_val-Loss: 2.3197 target_val-Acc: 0.4510, Cost 5.9 sec
+09-24 11:05:50 -----Epoch 231/299-----
+09-24 11:05:50 current lr: [0.0001]
+09-24 11:05:51 Epoch: 231 source_train-Loss: 0.7204 source_train-Acc: 0.7146, Cost 0.9 sec
+09-24 11:05:51 Epoch: 231 source_val-Loss: 0.7360 source_val-Acc: 0.6976, Cost 0.2 sec
+09-24 11:05:56 Epoch: 231 target_val-Loss: 2.3617 target_val-Acc: 0.4365, Cost 5.1 sec
+09-24 11:05:56 -----Epoch 232/299-----
+09-24 11:05:56 current lr: [0.0001]
+09-24 11:05:56 Epoch: 232 source_train-Loss: 0.7136 source_train-Acc: 0.7102, Cost 0.7 sec
+09-24 11:05:57 Epoch: 232 source_val-Loss: 6.6100 source_val-Acc: 0.3510, Cost 0.2 sec
+09-24 11:05:59 Epoch: 232 target_val-Loss: 2.3458 target_val-Acc: 0.4468, Cost 2.0 sec
+09-24 11:05:59 -----Epoch 233/299-----
+09-24 11:05:59 current lr: [0.0001]
+09-24 11:05:59 Epoch: 233 source_train-Loss: 0.7435 source_train-Acc: 0.7008, Cost 0.1 sec
+09-24 11:05:59 Epoch: 233 source_val-Loss: 0.6013 source_val-Acc: 0.7572, Cost 0.0 sec
+09-24 11:06:00 Epoch: 233 target_val-Loss: 2.3688 target_val-Acc: 0.4500, Cost 0.9 sec
+09-24 11:06:00 -----Epoch 234/299-----
+09-24 11:06:00 current lr: [0.0001]
+09-24 11:06:00 Epoch: 234 source_train-Loss: 0.7452 source_train-Acc: 0.6958, Cost 0.1 sec
+09-24 11:06:00 Epoch: 234 source_val-Loss: 0.5747 source_val-Acc: 0.7815, Cost 0.0 sec
+09-24 11:06:01 Epoch: 234 target_val-Loss: 2.3398 target_val-Acc: 0.4533, Cost 0.8 sec
+09-24 11:06:01 -----Epoch 235/299-----
+09-24 11:06:01 current lr: [0.0001]
+09-24 11:06:01 Epoch: 235 source_train-Loss: 0.7278 source_train-Acc: 0.7046, Cost 0.1 sec
+09-24 11:06:01 Epoch: 235 source_val-Loss: 0.7627 source_val-Acc: 0.6667, Cost 0.0 sec
+09-24 11:06:02 Epoch: 235 target_val-Loss: 2.3517 target_val-Acc: 0.4556, Cost 0.8 sec
+09-24 11:06:02 -----Epoch 236/299-----
+09-24 11:06:02 current lr: [0.0001]
+09-24 11:06:02 Epoch: 236 source_train-Loss: 0.7144 source_train-Acc: 0.7262, Cost 0.1 sec
+09-24 11:06:02 Epoch: 236 source_val-Loss: 7.0333 source_val-Acc: 0.3466, Cost 0.0 sec
+09-24 11:06:03 Epoch: 236 target_val-Loss: 2.2545 target_val-Acc: 0.4514, Cost 0.9 sec
+09-24 11:06:03 -----Epoch 237/299-----
+09-24 11:06:03 current lr: [0.0001]
+09-24 11:06:03 Epoch: 237 source_train-Loss: 0.7086 source_train-Acc: 0.7052, Cost 0.1 sec
+09-24 11:06:03 Epoch: 237 source_val-Loss: 4.4689 source_val-Acc: 0.3731, Cost 0.0 sec
+09-24 11:06:04 Epoch: 237 target_val-Loss: 2.3226 target_val-Acc: 0.4388, Cost 0.8 sec
+09-24 11:06:04 -----Epoch 238/299-----
+09-24 11:06:04 current lr: [0.0001]
+09-24 11:06:04 Epoch: 238 source_train-Loss: 0.7329 source_train-Acc: 0.7052, Cost 0.1 sec
+09-24 11:06:04 Epoch: 238 source_val-Loss: 0.6875 source_val-Acc: 0.7241, Cost 0.0 sec
+09-24 11:06:05 Epoch: 238 target_val-Loss: 2.3488 target_val-Acc: 0.4384, Cost 0.9 sec
+09-24 11:06:05 -----Epoch 239/299-----
+09-24 11:06:05 current lr: [0.0001]
+09-24 11:06:05 Epoch: 239 source_train-Loss: 0.7275 source_train-Acc: 0.7085, Cost 0.1 sec
+09-24 11:06:05 Epoch: 239 source_val-Loss: 2.3664 source_val-Acc: 0.4283, Cost 0.0 sec
+09-24 11:06:06 Epoch: 239 target_val-Loss: 2.3023 target_val-Acc: 0.4435, Cost 0.8 sec
+09-24 11:06:06 -----Epoch 240/299-----
+09-24 11:06:06 current lr: [0.0001]
+09-24 11:06:06 Epoch: 240 source_train-Loss: 0.7129 source_train-Acc: 0.7268, Cost 0.1 sec
+09-24 11:06:06 Epoch: 240 source_val-Loss: 0.8062 source_val-Acc: 0.6667, Cost 0.0 sec
+09-24 11:06:07 Epoch: 240 target_val-Loss: 2.2961 target_val-Acc: 0.4500, Cost 0.8 sec
+09-24 11:06:07 -----Epoch 241/299-----
+09-24 11:06:07 current lr: [0.0001]
+09-24 11:06:07 Epoch: 241 source_train-Loss: 0.7366 source_train-Acc: 0.7140, Cost 0.1 sec
+09-24 11:06:07 Epoch: 241 source_val-Loss: 0.5882 source_val-Acc: 0.7704, Cost 0.0 sec
+09-24 11:06:08 Epoch: 241 target_val-Loss: 2.3528 target_val-Acc: 0.4514, Cost 0.9 sec
+09-24 11:06:08 -----Epoch 242/299-----
+09-24 11:06:08 current lr: [0.0001]
+09-24 11:06:08 Epoch: 242 source_train-Loss: 0.7529 source_train-Acc: 0.7058, Cost 0.1 sec
+09-24 11:06:08 Epoch: 242 source_val-Loss: 0.5994 source_val-Acc: 0.7616, Cost 0.0 sec
+09-24 11:06:09 Epoch: 242 target_val-Loss: 2.2756 target_val-Acc: 0.4360, Cost 0.9 sec
+09-24 11:06:09 -----Epoch 243/299-----
+09-24 11:06:09 current lr: [0.0001]
+09-24 11:06:09 Epoch: 243 source_train-Loss: 0.7169 source_train-Acc: 0.7102, Cost 0.1 sec
+09-24 11:06:09 Epoch: 243 source_val-Loss: 2.5514 source_val-Acc: 0.3974, Cost 0.0 sec
+09-24 11:06:10 Epoch: 243 target_val-Loss: 2.3138 target_val-Acc: 0.4472, Cost 0.8 sec
+09-24 11:06:10 -----Epoch 244/299-----
+09-24 11:06:10 current lr: [0.0001]
+09-24 11:06:10 Epoch: 244 source_train-Loss: 0.7213 source_train-Acc: 0.7124, Cost 0.1 sec
+09-24 11:06:10 Epoch: 244 source_val-Loss: 0.5833 source_val-Acc: 0.7682, Cost 0.0 sec
+09-24 11:06:11 Epoch: 244 target_val-Loss: 2.3967 target_val-Acc: 0.4416, Cost 0.8 sec
+09-24 11:06:11 -----Epoch 245/299-----
+09-24 11:06:11 current lr: [0.0001]
+09-24 11:06:11 Epoch: 245 source_train-Loss: 0.7425 source_train-Acc: 0.6914, Cost 0.1 sec
+09-24 11:06:11 Epoch: 245 source_val-Loss: 2.4027 source_val-Acc: 0.4084, Cost 0.0 sec
+09-24 11:06:12 Epoch: 245 target_val-Loss: 2.3034 target_val-Acc: 0.4570, Cost 0.9 sec
+09-24 11:06:12 -----Epoch 246/299-----
+09-24 11:06:12 current lr: [0.0001]
+09-24 11:06:12 Epoch: 246 source_train-Loss: 0.7145 source_train-Acc: 0.7196, Cost 0.1 sec
+09-24 11:06:12 Epoch: 246 source_val-Loss: 0.5821 source_val-Acc: 0.7859, Cost 0.0 sec
+09-24 11:06:13 Epoch: 246 target_val-Loss: 2.2928 target_val-Acc: 0.4519, Cost 0.9 sec
+09-24 11:06:13 -----Epoch 247/299-----
+09-24 11:06:13 current lr: [0.0001]
+09-24 11:06:13 Epoch: 247 source_train-Loss: 0.7619 source_train-Acc: 0.7019, Cost 0.1 sec
+09-24 11:06:13 Epoch: 247 source_val-Loss: 0.5832 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:14 Epoch: 247 target_val-Loss: 2.3297 target_val-Acc: 0.4454, Cost 0.8 sec
+09-24 11:06:14 -----Epoch 248/299-----
+09-24 11:06:14 current lr: [0.0001]
+09-24 11:06:14 Epoch: 248 [512/1808], Train Loss: 0.7307 Train Acc: 0.7081,933.4 examples/sec 0.07 sec/batch
+09-24 11:06:14 Epoch: 248 source_train-Loss: 0.7342 source_train-Acc: 0.7080, Cost 0.1 sec
+09-24 11:06:14 Epoch: 248 source_val-Loss: 0.7482 source_val-Acc: 0.6777, Cost 0.0 sec
+09-24 11:06:15 Epoch: 248 target_val-Loss: 2.3267 target_val-Acc: 0.4491, Cost 0.9 sec
+09-24 11:06:15 -----Epoch 249/299-----
+09-24 11:06:15 current lr: [0.0001]
+09-24 11:06:15 Epoch: 249 source_train-Loss: 0.7330 source_train-Acc: 0.7129, Cost 0.1 sec
+09-24 11:06:15 Epoch: 249 source_val-Loss: 2.1203 source_val-Acc: 0.4327, Cost 0.0 sec
+09-24 11:06:16 Epoch: 249 target_val-Loss: 2.3286 target_val-Acc: 0.4477, Cost 0.8 sec
+09-24 11:06:16 -----Epoch 250/299-----
+09-24 11:06:16 current lr: [1.0000000000000002e-06]
+09-24 11:06:16 Epoch: 250 source_train-Loss: 0.7345 source_train-Acc: 0.7107, Cost 0.1 sec
+09-24 11:06:16 Epoch: 250 source_val-Loss: 0.5923 source_val-Acc: 0.7726, Cost 0.0 sec
+09-24 11:06:17 Epoch: 250 target_val-Loss: 2.3214 target_val-Acc: 0.4477, Cost 0.8 sec
+09-24 11:06:17 -----Epoch 251/299-----
+09-24 11:06:17 current lr: [1e-05]
+09-24 11:06:17 Epoch: 251 source_train-Loss: 0.7119 source_train-Acc: 0.7063, Cost 0.1 sec
+09-24 11:06:17 Epoch: 251 source_val-Loss: 0.5662 source_val-Acc: 0.7859, Cost 0.0 sec
+09-24 11:06:18 Epoch: 251 target_val-Loss: 2.3129 target_val-Acc: 0.4482, Cost 0.9 sec
+09-24 11:06:18 -----Epoch 252/299-----
+09-24 11:06:18 current lr: [1e-05]
+09-24 11:06:18 Epoch: 252 source_train-Loss: 0.7203 source_train-Acc: 0.7113, Cost 0.1 sec
+09-24 11:06:18 Epoch: 252 source_val-Loss: 0.5640 source_val-Acc: 0.7881, Cost 0.0 sec
+09-24 11:06:19 Epoch: 252 target_val-Loss: 2.3159 target_val-Acc: 0.4482, Cost 0.8 sec
+09-24 11:06:19 -----Epoch 253/299-----
+09-24 11:06:19 current lr: [1e-05]
+09-24 11:06:19 Epoch: 253 source_train-Loss: 0.7231 source_train-Acc: 0.7069, Cost 0.1 sec
+09-24 11:06:19 Epoch: 253 source_val-Loss: 0.5689 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:20 Epoch: 253 target_val-Loss: 2.3352 target_val-Acc: 0.4468, Cost 0.9 sec
+09-24 11:06:20 -----Epoch 254/299-----
+09-24 11:06:20 current lr: [1e-05]
+09-24 11:06:20 Epoch: 254 source_train-Loss: 0.7180 source_train-Acc: 0.7190, Cost 0.1 sec
+09-24 11:06:20 Epoch: 254 source_val-Loss: 0.5853 source_val-Acc: 0.7726, Cost 0.0 sec
+09-24 11:06:21 Epoch: 254 target_val-Loss: 2.3299 target_val-Acc: 0.4477, Cost 0.9 sec
+09-24 11:06:21 -----Epoch 255/299-----
+09-24 11:06:21 current lr: [1e-05]
+09-24 11:06:21 Epoch: 255 source_train-Loss: 0.6985 source_train-Acc: 0.7157, Cost 0.1 sec
+09-24 11:06:21 Epoch: 255 source_val-Loss: 0.5666 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:22 Epoch: 255 target_val-Loss: 2.3254 target_val-Acc: 0.4491, Cost 0.9 sec
+09-24 11:06:22 -----Epoch 256/299-----
+09-24 11:06:22 current lr: [1e-05]
+09-24 11:06:22 Epoch: 256 source_train-Loss: 0.7113 source_train-Acc: 0.7035, Cost 0.1 sec
+09-24 11:06:22 Epoch: 256 source_val-Loss: 0.5656 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:23 Epoch: 256 target_val-Loss: 2.3237 target_val-Acc: 0.4472, Cost 0.9 sec
+09-24 11:06:23 -----Epoch 257/299-----
+09-24 11:06:23 current lr: [1e-05]
+09-24 11:06:23 Epoch: 257 source_train-Loss: 0.7239 source_train-Acc: 0.7207, Cost 0.1 sec
+09-24 11:06:23 Epoch: 257 source_val-Loss: 0.6166 source_val-Acc: 0.7506, Cost 0.0 sec
+09-24 11:06:24 Epoch: 257 target_val-Loss: 2.3191 target_val-Acc: 0.4463, Cost 0.8 sec
+09-24 11:06:24 -----Epoch 258/299-----
+09-24 11:06:24 current lr: [1e-05]
+09-24 11:06:24 Epoch: 258 source_train-Loss: 0.7121 source_train-Acc: 0.7129, Cost 0.1 sec
+09-24 11:06:24 Epoch: 258 source_val-Loss: 0.5643 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:25 Epoch: 258 target_val-Loss: 2.3236 target_val-Acc: 0.4477, Cost 0.8 sec
+09-24 11:06:25 -----Epoch 259/299-----
+09-24 11:06:25 current lr: [1e-05]
+09-24 11:06:25 Epoch: 259 source_train-Loss: 0.7131 source_train-Acc: 0.7113, Cost 0.1 sec
+09-24 11:06:25 Epoch: 259 source_val-Loss: 0.5666 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:26 Epoch: 259 target_val-Loss: 2.3257 target_val-Acc: 0.4477, Cost 0.8 sec
+09-24 11:06:26 -----Epoch 260/299-----
+09-24 11:06:26 current lr: [1e-05]
+09-24 11:06:26 Epoch: 260 source_train-Loss: 0.7040 source_train-Acc: 0.7223, Cost 0.1 sec
+09-24 11:06:26 Epoch: 260 source_val-Loss: 0.5660 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:06:27 Epoch: 260 target_val-Loss: 2.3313 target_val-Acc: 0.4482, Cost 0.8 sec
+09-24 11:06:27 -----Epoch 261/299-----
+09-24 11:06:27 current lr: [1e-05]
+09-24 11:06:27 Epoch: 261 source_train-Loss: 0.7225 source_train-Acc: 0.7201, Cost 0.1 sec
+09-24 11:06:27 Epoch: 261 source_val-Loss: 0.5757 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:06:28 Epoch: 261 target_val-Loss: 2.3413 target_val-Acc: 0.4454, Cost 0.8 sec
+09-24 11:06:28 -----Epoch 262/299-----
+09-24 11:06:28 current lr: [1e-05]
+09-24 11:06:28 Epoch: 262 source_train-Loss: 0.7404 source_train-Acc: 0.6969, Cost 0.1 sec
+09-24 11:06:28 Epoch: 262 source_val-Loss: 0.5729 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:06:29 Epoch: 262 target_val-Loss: 2.3479 target_val-Acc: 0.4454, Cost 0.9 sec
+09-24 11:06:29 -----Epoch 263/299-----
+09-24 11:06:29 current lr: [1e-05]
+09-24 11:06:29 Epoch: 263 source_train-Loss: 0.7001 source_train-Acc: 0.7212, Cost 0.1 sec
+09-24 11:06:29 Epoch: 263 source_val-Loss: 0.5861 source_val-Acc: 0.7704, Cost 0.0 sec
+09-24 11:06:30 Epoch: 263 target_val-Loss: 2.3389 target_val-Acc: 0.4444, Cost 0.9 sec
+09-24 11:06:30 -----Epoch 264/299-----
+09-24 11:06:30 current lr: [1e-05]
+09-24 11:06:30 Epoch: 264 source_train-Loss: 0.7116 source_train-Acc: 0.7251, Cost 0.1 sec
+09-24 11:06:30 Epoch: 264 source_val-Loss: 0.5842 source_val-Acc: 0.7682, Cost 0.0 sec
+09-24 11:06:31 Epoch: 264 target_val-Loss: 2.3432 target_val-Acc: 0.4435, Cost 0.8 sec
+09-24 11:06:31 -----Epoch 265/299-----
+09-24 11:06:31 current lr: [1e-05]
+09-24 11:06:31 Epoch: 265 source_train-Loss: 0.7096 source_train-Acc: 0.7091, Cost 0.1 sec
+09-24 11:06:31 Epoch: 265 source_val-Loss: 0.5814 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:32 Epoch: 265 target_val-Loss: 2.3380 target_val-Acc: 0.4449, Cost 0.8 sec
+09-24 11:06:32 -----Epoch 266/299-----
+09-24 11:06:32 current lr: [1e-05]
+09-24 11:06:32 Epoch: 266 source_train-Loss: 0.7293 source_train-Acc: 0.7140, Cost 0.1 sec
+09-24 11:06:32 Epoch: 266 source_val-Loss: 0.5653 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:06:33 Epoch: 266 target_val-Loss: 2.3475 target_val-Acc: 0.4449, Cost 0.8 sec
+09-24 11:06:33 -----Epoch 267/299-----
+09-24 11:06:33 current lr: [1e-05]
+09-24 11:06:33 Epoch: 267 source_train-Loss: 0.7351 source_train-Acc: 0.7096, Cost 0.1 sec
+09-24 11:06:33 Epoch: 267 source_val-Loss: 0.5751 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:06:34 Epoch: 267 target_val-Loss: 2.3593 target_val-Acc: 0.4430, Cost 0.8 sec
+09-24 11:06:34 -----Epoch 268/299-----
+09-24 11:06:34 current lr: [1e-05]
+09-24 11:06:34 Epoch: 268 [448/1808], Train Loss: 0.7192 Train Acc: 0.7125,1851.1 examples/sec 0.03 sec/batch
+09-24 11:06:34 Epoch: 268 source_train-Loss: 0.7262 source_train-Acc: 0.7024, Cost 0.1 sec
+09-24 11:06:34 Epoch: 268 source_val-Loss: 0.5747 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:35 Epoch: 268 target_val-Loss: 2.3650 target_val-Acc: 0.4444, Cost 0.8 sec
+09-24 11:06:35 -----Epoch 269/299-----
+09-24 11:06:35 current lr: [1e-05]
+09-24 11:06:35 Epoch: 269 source_train-Loss: 0.7411 source_train-Acc: 0.7058, Cost 0.1 sec
+09-24 11:06:35 Epoch: 269 source_val-Loss: 0.5707 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:36 Epoch: 269 target_val-Loss: 2.3622 target_val-Acc: 0.4444, Cost 0.8 sec
+09-24 11:06:36 -----Epoch 270/299-----
+09-24 11:06:36 current lr: [1e-05]
+09-24 11:06:36 Epoch: 270 source_train-Loss: 0.7080 source_train-Acc: 0.7279, Cost 0.1 sec
+09-24 11:06:36 Epoch: 270 source_val-Loss: 0.5797 source_val-Acc: 0.7726, Cost 0.0 sec
+09-24 11:06:37 Epoch: 270 target_val-Loss: 2.3591 target_val-Acc: 0.4444, Cost 0.8 sec
+09-24 11:06:37 -----Epoch 271/299-----
+09-24 11:06:37 current lr: [1e-05]
+09-24 11:06:37 Epoch: 271 source_train-Loss: 0.7104 source_train-Acc: 0.7240, Cost 0.1 sec
+09-24 11:06:37 Epoch: 271 source_val-Loss: 0.6275 source_val-Acc: 0.7307, Cost 0.0 sec
+09-24 11:06:38 Epoch: 271 target_val-Loss: 2.3476 target_val-Acc: 0.4444, Cost 0.8 sec
+09-24 11:06:38 -----Epoch 272/299-----
+09-24 11:06:38 current lr: [1e-05]
+09-24 11:06:38 Epoch: 272 source_train-Loss: 0.7662 source_train-Acc: 0.6798, Cost 0.1 sec
+09-24 11:06:38 Epoch: 272 source_val-Loss: 0.5647 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:39 Epoch: 272 target_val-Loss: 2.3387 target_val-Acc: 0.4482, Cost 0.9 sec
+09-24 11:06:39 -----Epoch 273/299-----
+09-24 11:06:39 current lr: [1e-05]
+09-24 11:06:39 Epoch: 273 source_train-Loss: 0.6827 source_train-Acc: 0.7168, Cost 0.1 sec
+09-24 11:06:39 Epoch: 273 source_val-Loss: 0.5629 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:06:40 Epoch: 273 target_val-Loss: 2.3303 target_val-Acc: 0.4477, Cost 0.8 sec
+09-24 11:06:40 -----Epoch 274/299-----
+09-24 11:06:40 current lr: [1e-05]
+09-24 11:06:40 Epoch: 274 source_train-Loss: 0.7047 source_train-Acc: 0.7257, Cost 0.1 sec
+09-24 11:06:40 Epoch: 274 source_val-Loss: 0.5676 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:41 Epoch: 274 target_val-Loss: 2.3376 target_val-Acc: 0.4458, Cost 0.8 sec
+09-24 11:06:41 -----Epoch 275/299-----
+09-24 11:06:41 current lr: [1e-05]
+09-24 11:06:41 Epoch: 275 source_train-Loss: 0.7189 source_train-Acc: 0.6969, Cost 0.1 sec
+09-24 11:06:41 Epoch: 275 source_val-Loss: 0.5755 source_val-Acc: 0.7726, Cost 0.0 sec
+09-24 11:06:42 Epoch: 275 target_val-Loss: 2.3367 target_val-Acc: 0.4472, Cost 0.9 sec
+09-24 11:06:42 -----Epoch 276/299-----
+09-24 11:06:42 current lr: [1e-05]
+09-24 11:06:42 Epoch: 276 source_train-Loss: 0.7314 source_train-Acc: 0.7002, Cost 0.1 sec
+09-24 11:06:42 Epoch: 276 source_val-Loss: 0.6728 source_val-Acc: 0.7174, Cost 0.0 sec
+09-24 11:06:43 Epoch: 276 target_val-Loss: 2.3332 target_val-Acc: 0.4458, Cost 0.8 sec
+09-24 11:06:43 -----Epoch 277/299-----
+09-24 11:06:43 current lr: [1e-05]
+09-24 11:06:43 Epoch: 277 source_train-Loss: 0.7296 source_train-Acc: 0.7069, Cost 0.2 sec
+09-24 11:06:43 Epoch: 277 source_val-Loss: 0.5673 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:06:44 Epoch: 277 target_val-Loss: 2.3234 target_val-Acc: 0.4486, Cost 0.8 sec
+09-24 11:06:44 -----Epoch 278/299-----
+09-24 11:06:44 current lr: [1e-05]
+09-24 11:06:44 Epoch: 278 source_train-Loss: 0.7409 source_train-Acc: 0.6941, Cost 0.1 sec
+09-24 11:06:44 Epoch: 278 source_val-Loss: 0.5671 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:45 Epoch: 278 target_val-Loss: 2.3234 target_val-Acc: 0.4482, Cost 0.9 sec
+09-24 11:06:45 -----Epoch 279/299-----
+09-24 11:06:45 current lr: [1e-05]
+09-24 11:06:45 Epoch: 279 source_train-Loss: 0.6971 source_train-Acc: 0.7229, Cost 0.2 sec
+09-24 11:06:45 Epoch: 279 source_val-Loss: 0.5690 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:06:46 Epoch: 279 target_val-Loss: 2.3398 target_val-Acc: 0.4454, Cost 0.8 sec
+09-24 11:06:46 -----Epoch 280/299-----
+09-24 11:06:46 current lr: [1e-05]
+09-24 11:06:46 Epoch: 280 source_train-Loss: 0.7056 source_train-Acc: 0.7196, Cost 0.1 sec
+09-24 11:06:46 Epoch: 280 source_val-Loss: 0.5695 source_val-Acc: 0.7815, Cost 0.0 sec
+09-24 11:06:47 Epoch: 280 target_val-Loss: 2.3488 target_val-Acc: 0.4449, Cost 0.9 sec
+09-24 11:06:47 -----Epoch 281/299-----
+09-24 11:06:47 current lr: [1e-05]
+09-24 11:06:47 Epoch: 281 source_train-Loss: 0.7016 source_train-Acc: 0.7201, Cost 0.1 sec
+09-24 11:06:47 Epoch: 281 source_val-Loss: 0.5698 source_val-Acc: 0.7815, Cost 0.0 sec
+09-24 11:06:48 Epoch: 281 target_val-Loss: 2.3578 target_val-Acc: 0.4444, Cost 0.8 sec
+09-24 11:06:48 -----Epoch 282/299-----
+09-24 11:06:48 current lr: [1e-05]
+09-24 11:06:48 Epoch: 282 source_train-Loss: 0.7203 source_train-Acc: 0.7140, Cost 0.1 sec
+09-24 11:06:48 Epoch: 282 source_val-Loss: 0.5635 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:49 Epoch: 282 target_val-Loss: 2.3665 target_val-Acc: 0.4440, Cost 0.9 sec
+09-24 11:06:49 -----Epoch 283/299-----
+09-24 11:06:49 current lr: [1e-05]
+09-24 11:06:49 Epoch: 283 source_train-Loss: 0.7198 source_train-Acc: 0.7113, Cost 0.1 sec
+09-24 11:06:49 Epoch: 283 source_val-Loss: 0.5717 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:06:50 Epoch: 283 target_val-Loss: 2.3637 target_val-Acc: 0.4472, Cost 0.9 sec
+09-24 11:06:50 -----Epoch 284/299-----
+09-24 11:06:50 current lr: [1e-05]
+09-24 11:06:50 Epoch: 284 source_train-Loss: 0.7228 source_train-Acc: 0.7074, Cost 0.1 sec
+09-24 11:06:50 Epoch: 284 source_val-Loss: 0.5687 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:06:51 Epoch: 284 target_val-Loss: 2.3657 target_val-Acc: 0.4468, Cost 0.8 sec
+09-24 11:06:51 -----Epoch 285/299-----
+09-24 11:06:51 current lr: [1e-05]
+09-24 11:06:51 Epoch: 285 source_train-Loss: 0.7232 source_train-Acc: 0.7146, Cost 0.1 sec
+09-24 11:06:51 Epoch: 285 source_val-Loss: 0.7311 source_val-Acc: 0.6887, Cost 0.0 sec
+09-24 11:06:52 Epoch: 285 target_val-Loss: 2.3593 target_val-Acc: 0.4463, Cost 0.9 sec
+09-24 11:06:52 -----Epoch 286/299-----
+09-24 11:06:52 current lr: [1e-05]
+09-24 11:06:52 Epoch: 286 source_train-Loss: 0.7473 source_train-Acc: 0.7008, Cost 0.1 sec
+09-24 11:06:52 Epoch: 286 source_val-Loss: 0.5641 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:06:53 Epoch: 286 target_val-Loss: 2.3682 target_val-Acc: 0.4449, Cost 0.8 sec
+09-24 11:06:53 -----Epoch 287/299-----
+09-24 11:06:53 current lr: [1e-05]
+09-24 11:06:53 Epoch: 287 source_train-Loss: 0.7107 source_train-Acc: 0.7218, Cost 0.1 sec
+09-24 11:06:53 Epoch: 287 source_val-Loss: 0.5718 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:54 Epoch: 287 target_val-Loss: 2.3537 target_val-Acc: 0.4458, Cost 0.8 sec
+09-24 11:06:54 -----Epoch 288/299-----
+09-24 11:06:54 current lr: [1e-05]
+09-24 11:06:54 Epoch: 288 source_train-Loss: 0.6977 source_train-Acc: 0.7118, Cost 0.1 sec
+09-24 11:06:54 Epoch: 288 source_val-Loss: 0.5675 source_val-Acc: 0.7748, Cost 0.0 sec
+09-24 11:06:55 Epoch: 288 target_val-Loss: 2.3496 target_val-Acc: 0.4458, Cost 0.8 sec
+09-24 11:06:55 -----Epoch 289/299-----
+09-24 11:06:55 current lr: [1e-05]
+09-24 11:06:55 Epoch: 289 [1216/1808], Train Loss: 0.7187 Train Acc: 0.7112,1777.7 examples/sec 0.04 sec/batch
+09-24 11:06:55 Epoch: 289 source_train-Loss: 0.7205 source_train-Acc: 0.7074, Cost 0.1 sec
+09-24 11:06:55 Epoch: 289 source_val-Loss: 0.6066 source_val-Acc: 0.7550, Cost 0.0 sec
+09-24 11:06:56 Epoch: 289 target_val-Loss: 2.3560 target_val-Acc: 0.4463, Cost 0.8 sec
+09-24 11:06:56 -----Epoch 290/299-----
+09-24 11:06:56 current lr: [1e-05]
+09-24 11:06:56 Epoch: 290 source_train-Loss: 0.7089 source_train-Acc: 0.7190, Cost 0.1 sec
+09-24 11:06:56 Epoch: 290 source_val-Loss: 0.5729 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:06:57 Epoch: 290 target_val-Loss: 2.3524 target_val-Acc: 0.4435, Cost 0.9 sec
+09-24 11:06:57 -----Epoch 291/299-----
+09-24 11:06:57 current lr: [1e-05]
+09-24 11:06:57 Epoch: 291 source_train-Loss: 0.7007 source_train-Acc: 0.7102, Cost 0.1 sec
+09-24 11:06:57 Epoch: 291 source_val-Loss: 0.6472 source_val-Acc: 0.7263, Cost 0.0 sec
+09-24 11:06:58 Epoch: 291 target_val-Loss: 2.3395 target_val-Acc: 0.4463, Cost 0.9 sec
+09-24 11:06:58 -----Epoch 292/299-----
+09-24 11:06:58 current lr: [1e-05]
+09-24 11:06:58 Epoch: 292 source_train-Loss: 0.7162 source_train-Acc: 0.7168, Cost 0.1 sec
+09-24 11:06:58 Epoch: 292 source_val-Loss: 0.6657 source_val-Acc: 0.7196, Cost 0.0 sec
+09-24 11:06:59 Epoch: 292 target_val-Loss: 2.3475 target_val-Acc: 0.4454, Cost 0.9 sec
+09-24 11:06:59 -----Epoch 293/299-----
+09-24 11:06:59 current lr: [1e-05]
+09-24 11:06:59 Epoch: 293 source_train-Loss: 0.7090 source_train-Acc: 0.7174, Cost 0.1 sec
+09-24 11:06:59 Epoch: 293 source_val-Loss: 0.5626 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:07:00 Epoch: 293 target_val-Loss: 2.3461 target_val-Acc: 0.4468, Cost 0.8 sec
+09-24 11:07:00 -----Epoch 294/299-----
+09-24 11:07:00 current lr: [1e-05]
+09-24 11:07:00 Epoch: 294 source_train-Loss: 0.7287 source_train-Acc: 0.7069, Cost 0.1 sec
+09-24 11:07:00 Epoch: 294 source_val-Loss: 0.5730 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:07:01 Epoch: 294 target_val-Loss: 2.3355 target_val-Acc: 0.4472, Cost 0.8 sec
+09-24 11:07:01 -----Epoch 295/299-----
+09-24 11:07:01 current lr: [1e-05]
+09-24 11:07:01 Epoch: 295 source_train-Loss: 0.7403 source_train-Acc: 0.7024, Cost 0.1 sec
+09-24 11:07:01 Epoch: 295 source_val-Loss: 0.5671 source_val-Acc: 0.7837, Cost 0.0 sec
+09-24 11:07:02 Epoch: 295 target_val-Loss: 2.3453 target_val-Acc: 0.4472, Cost 0.8 sec
+09-24 11:07:02 -----Epoch 296/299-----
+09-24 11:07:02 current lr: [1e-05]
+09-24 11:07:02 Epoch: 296 source_train-Loss: 0.7174 source_train-Acc: 0.6969, Cost 0.1 sec
+09-24 11:07:02 Epoch: 296 source_val-Loss: 0.5797 source_val-Acc: 0.7815, Cost 0.0 sec
+09-24 11:07:03 Epoch: 296 target_val-Loss: 2.3507 target_val-Acc: 0.4472, Cost 0.8 sec
+09-24 11:07:03 -----Epoch 297/299-----
+09-24 11:07:03 current lr: [1e-05]
+09-24 11:07:03 Epoch: 297 source_train-Loss: 0.7567 source_train-Acc: 0.6969, Cost 0.1 sec
+09-24 11:07:03 Epoch: 297 source_val-Loss: 0.5645 source_val-Acc: 0.7792, Cost 0.0 sec
+09-24 11:07:04 Epoch: 297 target_val-Loss: 2.3491 target_val-Acc: 0.4458, Cost 0.9 sec
+09-24 11:07:04 -----Epoch 298/299-----
+09-24 11:07:04 current lr: [1e-05]
+09-24 11:07:04 Epoch: 298 source_train-Loss: 0.7281 source_train-Acc: 0.6980, Cost 0.1 sec
+09-24 11:07:04 Epoch: 298 source_val-Loss: 0.5655 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:07:05 Epoch: 298 target_val-Loss: 2.3458 target_val-Acc: 0.4468, Cost 0.8 sec
+09-24 11:07:05 -----Epoch 299/299-----
+09-24 11:07:05 current lr: [1e-05]
+09-24 11:07:05 Epoch: 299 source_train-Loss: 0.7134 source_train-Acc: 0.7074, Cost 0.1 sec
+09-24 11:07:05 Epoch: 299 source_val-Loss: 0.5667 source_val-Acc: 0.7770, Cost 0.0 sec
+09-24 11:07:06 Epoch: 299 target_val-Loss: 2.3458 target_val-Acc: 0.4486, Cost 0.8 sec
+09-24 11:07:06 save best model epoch 299, acc 0.4486

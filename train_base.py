@@ -18,11 +18,11 @@ def parse_args():
     parser = argparse.ArgumentParser(description='Train')
 
     # model and data parameters
-    parser.add_argument('--model_name', type=str, default='CNN_1d', help='the name of the model')
+    parser.add_argument('--model_name', type=str, default='ResidualMultiBranchCNN', help='the name of the model')
     parser.add_argument('--data_name', type=str, default='BearingDataset', help='the name of the data')
     parser.add_argument('--data_dir', type=str, default=r'C:/Users/鸡脯乔格/Desktop/分类数据(特征版)', help='the directory of the data')
 
-    parser.add_argument('--transfer_task', type=list, default=[[0], [1]], help='transfer learning tasks')
+    parser.add_argument('--transfer_task', type=list, default=[[0], [3]], help='transfer learning tasks')
     parser.add_argument('--normlizetype', type=str, default='mean-std', help='nomalization type')
 
 
